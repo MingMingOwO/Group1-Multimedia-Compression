@@ -1,109 +1,109 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>第 2 章｜影像壓縮｜多媒體學習站</title>
+    <title>Chapter 2 | Image Compression | Multimedia Learning Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
         <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
-        <h1>第 2 章｜影像壓縮</h1>
-        <nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a
-                href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav>
+        <h1>Chapter 2 | Image Compression</h1>
+        <nav><a href="index.html">Home</a><a href="requirements.html">Requirements</a><a href="github-guide.html">GitHub Guide</a><a
+                href="resources.html">Resources</a><a href="contributions.html">Contributions</a></nav>
     </header>
     <main>
         <section>
-            <h2>章節主題與負責人</h2>
-            <p>章節名稱：影像壓縮（JPEG、PNG、WebP、AVIF）｜姓名：馬柏凱｜學號：1130457</p>
+            <h2>Chapter Topic &amp; Author</h2>
+            <p>Topic: Image Compression (JPEG, PNG, WebP, AVIF) | Name: Po-Kai Ma | Student ID: 1130457</p>
 
-            <h2>核心概念</h2>
-            <p>未經壓縮的點陣圖檔案龐大，原因在於影像含有大量<strong>空間冗餘</strong>（相鄰像素顏色接近）與<strong>視覺冗餘</strong>（人眼對亮度敏感，對細微色彩與高頻紋理較不敏感）。現代靜態影像格式主要透過「預測」、「頻域轉換」與「量化」三種機制去除冗餘，並分為無失真與有失真兩條路線。</p>
-            <p><strong>無失真壓縮（PNG）：</strong>不使用會破壞像素的量化步驟，而是先利用 5 種空間<strong>預測濾波器</strong>（None、Sub、Up、Average、Paeth），根據相鄰像素預測當前值並只記錄誤差，再經 DEFLATE（LZ77 結合霍夫曼編碼）輸出，可 100% 還原原圖 [2]。</p>
-            <p><strong>經典有失真壓縮（JPEG）：</strong>先將 RGB 轉為 YCbCr 並對色度降採樣，再切為 8×8 區塊做<strong>離散餘弦轉換（DCT）</strong>將能量集中於低頻；接著透過<strong>量化（Quantization）</strong>將高頻係數除以步長並四捨五入捨去細節——這是不可逆失真真正發生的步驟，最後經 Zig-Zag 掃描與霍夫曼編碼完成壓縮 [1]。</p>
-            <p><strong>現代混合壓縮（WebP 與 AVIF）：</strong>分別改編自 VP8 與 AV1 影片關鍵幀技術，在頻域轉換前加入多方向<strong>幀內預測（Intra Prediction）</strong>，僅對預測殘差進行可變區塊轉換、量化與算術熵編碼，因此能在同等畫質下大幅縮減檔案，並兼顧透明通道與高動態範圍支援 [3][4]。</p>
+            <h2>Core Concepts</h2>
+            <p>Uncompressed bitmap images take up large amounts of storage because they contain heavy <strong>spatial redundancy</strong> (neighboring pixels often share similar colors) and <strong>visual redundancy</strong> (human eyes are more sensitive to brightness than to fine color or high-frequency texture details). Modern still-image formats remove these redundancies through three main mechanisms—prediction, frequency transformation, and quantization—split into lossless and lossy approaches.</p>
+            <p><strong>Lossless Compression (PNG):</strong> PNG skips the destructive quantization step. Instead, it applies five spatial <strong>prediction filters</strong> (None, Sub, Up, Average, Paeth) to predict each pixel from its neighbors and stores only the small prediction errors. The filtered data is then compressed with DEFLATE (LZ77 combined with Huffman coding), allowing 100% exact pixel reconstruction [2].</p>
+            <p><strong>Classic Lossy Compression (JPEG):</strong> JPEG first converts RGB images to YCbCr and subsamples the chroma channels. It then divides the image into 8×8 blocks and applies the <strong>Discrete Cosine Transform (DCT)</strong> to concentrate visual energy into low-frequency coefficients. Next, <strong>quantization</strong> divides and rounds off high-frequency coefficients—this is where irreversible quality loss actually occurs—followed by Zig-Zag scanning and Huffman coding [1].</p>
+            <p><strong>Modern Hybrid Compression (WebP &amp; AVIF):</strong> Adapted from VP8 and AV1 video keyframe coding respectively, WebP and AVIF add multi-directional <strong>intra-frame prediction</strong> before transformation. By transforming, quantizing, and entropy-coding only the prediction residuals with flexible block sizes and modern arithmetic/symbol coding, they achieve much smaller file sizes at similar visual quality while supporting transparency and high dynamic range [3][4].</p>
 
-            <h2>自製概念圖</h2>
-            <p><img src="images/sec2-compression-flow.png" alt="無失真 PNG 與有失真 JPEG、WebP、AVIF 影像壓縮雙路徑流程圖，紅框標示量化為不可逆失真發生點" style="max-width:100%;height:auto;"></p>
-            <p>圖 2-1：無失真（PNG）與有失真（JPEG、WebP、AVIF）影像壓縮流程對照圖，標註預測、轉換與量化失真發生點。圖片來源，由ppt自製繪圖；編碼流程架構整理自 Wallace (1992) [1]、IETF RFC 2083 [2] 與 AOMedia AVIF 規格書 [4]。</p>
+            <h2>Custom Concept Diagram</h2>
+            <p><img src="images/sec2-compression-flow.png" alt="Dual-path image compression flowchart comparing lossless PNG with lossy JPEG, WebP, and AVIF, highlighting quantization in red as the point of irreversible loss" style="max-width:100%;height:auto;"></p>
+            <p>Figure 2-1: Comparison of lossless (PNG) and lossy (JPEG, WebP, AVIF) image compression pipelines, highlighting prediction, transformation, and quantization. Source: Original diagram created by Paul (馬柏凱) in draw.io; pipeline stages adapted from Wallace (1992) [1], IETF RFC 2083 [2], and the AOMedia AVIF Specification [4].</p>
 
-            <h2>比較或結構化摘要</h2>
+            <h2>Comparison &amp; Structured Summary</h2>
             <table>
                 <tr>
-                    <th>影像格式</th>
-                    <th>壓縮類型</th>
-                    <th>核心壓縮機制</th>
-                    <th>透明與色深支援</th>
-                    <th>常見限制與適用場景</th>
+                    <th>Format</th>
+                    <th>Compression Type</th>
+                    <th>Core Mechanism</th>
+                    <th>Transparency &amp; Color Depth</th>
+                    <th>Limitations &amp; Best Use Cases</th>
                 </tr>
                 <tr>
                     <td><strong>JPEG</strong></td>
-                    <td>有失真</td>
-                    <td>YCbCr 抽樣 ＋ 8×8 DCT ＋ 量化 ＋ 霍夫曼編碼 [1]</td>
-                    <td>不支援透明、8-bit</td>
-                    <td>高壓縮率易出現 8×8 塊狀失真與文字邊緣振鈴；相容性最高，適合一般照片。</td>
+                    <td>Lossy</td>
+                    <td>YCbCr subsampling + 8×8 DCT + Quantization + Huffman coding [1]</td>
+                    <td>No transparency, 8-bit</td>
+                    <td>Prone to 8×8 blocking artifacts and ringing around sharp text at low bitrates; universal compatibility, best for standard photos.</td>
                 </tr>
                 <tr>
                     <td><strong>PNG</strong></td>
-                    <td>無失真</td>
-                    <td>5 種空間預測濾波 ＋ DEFLATE（LZ77＋霍夫曼）[2]</td>
-                    <td>支援 Alpha 透明、最高 16-bit</td>
-                    <td>儲存自然照片時檔案過大；適合 UI 圖示、Logo、文字截圖與線條圖。</td>
+                    <td>Lossless</td>
+                    <td>5 spatial prediction filters + DEFLATE (LZ77 + Huffman) [2]</td>
+                    <td>Alpha transparency, up to 16-bit</td>
+                    <td>Produces very large files for natural photographs; ideal for UI icons, logos, text screenshots, and line drawings.</td>
                 </tr>
                 <tr>
                     <td><strong>WebP</strong></td>
-                    <td>有失真／無失真</td>
-                    <td>VP8 幀內預測 ＋ 區塊轉換／量化 ＋ 算術編碼 [3]</td>
-                    <td>支援 Alpha 透明與動畫、8-bit</td>
-                    <td>極低位元率下細節易偏糊；現代瀏覽器普遍支援，適合網頁圖片主力替代方案。</td>
+                    <td>Lossy / Lossless</td>
+                    <td>VP8 intra prediction + block transform/quantization + arithmetic coding [3]</td>
+                    <td>Alpha transparency &amp; animation, 8-bit</td>
+                    <td>Fine details can look slightly soft at very low bitrates; widely supported across modern browsers, ideal general web replacement.</td>
                 </tr>
                 <tr>
                     <td><strong>AVIF</strong></td>
-                    <td>有失真／無失真</td>
-                    <td>AV1 多方向幀內預測 ＋ 可變區塊轉換／量化 ＋ 符號熵編碼 [4]</td>
-                    <td>支援 Alpha 透明、動畫、10/12-bit 與 HDR</td>
-                    <td>壓縮率最高，但編碼運算負載與耗時較高；適合高畫質縮圖與 HDR 網頁影像。</td>
+                    <td>Lossy / Lossless</td>
+                    <td>AV1 multi-directional intra prediction + variable block transform/quantization + symbol entropy coding [4]</td>
+                    <td>Alpha transparency, animation, 10/12-bit &amp; HDR</td>
+                    <td>Highest compression efficiency, but encoding requires noticeably higher CPU cost and time; ideal for high-quality thumbnails and HDR web images.</td>
                 </tr>
             </table>
-            <p>表格資料來源：整理自 IEEE JPEG 標準論文 [1]、IETF RFC 2083 [2]、Google WebP 研究報告 [3]、AOMedia AVIF 規格書 [4] 與 MDN Web Docs [5]。</p>
+            <p>Table sources: Compiled from the IEEE JPEG Standard paper [1], IETF RFC 2083 [2], Google WebP Compression Study [3], AOMedia AVIF Specification [4], and MDN Web Docs [5].</p>
 
-            <h2>實際應用</h2>
+            <h2>Practical Applications</h2>
             <ol>
-                <li><strong>現代網站圖片頻寬最佳化（WebP／AVIF）：</strong>為兼顧檔案大小與舊瀏覽器相容性，現代網站常透過 HTML 的 <code>&lt;picture&gt;</code> 標籤優先提供 AVIF 或 WebP，不支援時自動回退至 JPEG；來源與支持的主張：依 Google WebP 研究報告 [3] 與 MDN 影像格式指南 [5]，在相近視覺品質下導入現代格式可明顯減少傳輸流量並加速網頁載入。</li>
-                <li><strong>軟體介面、程式碼截圖與技術線條圖（PNG）：</strong>按鈕圖示、Logo 與含細字的電路圖具有銳利高對比邊緣，使用 JPEG 會因高頻量化在字邊產生振鈴雜訊；來源與支持的主張：依 IETF RFC 2083 規範 [2] 與 MDN 指南 [5]，PNG 的空間預測濾波與無失真編碼可完整保留銳利線條與 Alpha 透明背景。</li>
+                <li><strong>Web Image Bandwidth Optimization (WebP / AVIF):</strong> To balance smaller downloads with older browser compatibility, modern websites use the HTML <code>&lt;picture&gt;</code> element to serve AVIF or WebP first and automatically fall back to JPEG when unsupported. <em>Source &amp; Claim:</em> According to the Google WebP study [3] and MDN image format guide [5], adopting modern formats significantly reduces transfer size and speeds up page loading at comparable visual quality.</li>
+                <li><strong>UI Assets, Code Screenshots, and Technical Line Art (PNG):</strong> Interface icons, logos, and circuit diagrams with fine text have sharp, high-contrast edges where JPEG's high-frequency quantization introduces ringing noise. <em>Source &amp; Claim:</em> Based on IETF RFC 2083 [2] and MDN Web Docs [5], PNG's spatial prediction filters and lossless encoding keep sharp edges crisp while preserving full alpha transparency.</li>
             </ol>
         </section>
 
         <section>
-            <h2>延伸閱讀：至少五項附註資源</h2>
+            <h2>Further Reading: Five Annotated Resources</h2>
             <ol>
-                <li><strong>The JPEG Still Picture Compression Standard</strong>｜Gregory K. Wallace（IEEE Transactions on Consumer Electronics）｜學術論文，1992｜<a href="https://doi.org/10.1109/30.125072" target="_blank" rel="noopener">https://doi.org/10.1109/30.125072</a>｜<em>支持概念：</em>JPEG 的 8×8 DCT 頻域轉換、量化表設計與霍夫曼編碼流程。｜<em>閱讀理由：</em>由 JPEG 標準委員會主席撰寫的經典權威論文，完整交代有失真影像編碼的數學基礎。</li>
-                <li><strong>RFC 2083: PNG (Portable Network Graphics) Specification Version 1.0</strong>｜Thomas Boutell 等（IETF）｜國際技術標準，1997｜<a href="https://doi.org/10.17487/RFC2083" target="_blank" rel="noopener">https://doi.org/10.17487/RFC2083</a>｜<em>支持概念：</em>PNG 的 5 種空間預測濾波器（Filtering）、Alpha 透明通道與 DEFLATE 無失真壓縮結構。｜<em>閱讀理由：</em>官方技術標準文件，可直接查證 PNG 如何在不量化的情況下有效壓縮空間冗餘。</li>
-                <li><strong>WebP Compression Study</strong>｜Google Developers｜官方技術研究報告，2010（持續更新）｜<a href="https://developers.google.com/speed/webp/docs/webp_study" target="_blank" rel="noopener">https://developers.google.com/speed/webp/docs/webp_study</a>｜<em>支持概念：</em>WebP 的幀內預測壓縮效益，以及與 JPEG、PNG 在相同品質指標下的檔案體積比較。｜<em>閱讀理由：</em>具備大規模網頁圖片實測數據，有助於具體理解現代影像格式的頻寬優勢。</li>
-                <li><strong>AV1 Image File Format (AVIF) Specification</strong>｜Alliance for Open Media (AOMedia)｜國際技術標準（現行規格）｜<a href="https://aomediacodec.github.io/av1-avif/" target="_blank" rel="noopener">https://aomediacodec.github.io/av1-avif/</a>｜<em>支持概念：</em>AVIF 基於 AV1 幀內編碼的架構、10/12-bit 色深與 HDR 支援規格。｜<em>閱讀理由：</em>開放媒體聯盟第一手規格書，能精確對照靜態影像格式如何承襲影片編碼技術。</li>
-                <li><strong>Image file type and format guide</strong>｜MDN Web Docs（Mozilla）｜官方技術文件（持續更新）｜<a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types</a>｜<em>支持概念：</em>JPEG、PNG、WebP 與 AVIF 的特性比較、瀏覽器相容性與網頁實務派送方式。｜<em>閱讀理由：</em>網頁開發領域的權威實務指南，能快速對應壓縮理論與實際選用策略。</li>
+                <li><strong>The JPEG Still Picture Compression Standard</strong> | Gregory K. Wallace (IEEE Transactions on Consumer Electronics) | Academic Paper, 1992 | <a href="https://doi.org/10.1109/30.125072" target="_blank" rel="noopener">https://doi.org/10.1109/30.125072</a> | <em>Supported Concepts:</em> JPEG's 8×8 DCT frequency transform, quantization tables, and Huffman coding pipeline. | <em>Why Read:</em> Written by the chair of the JPEG committee, this foundational paper clearly explains the math behind lossy image compression.</li>
+                <li><strong>RFC 2083: PNG (Portable Network Graphics) Specification Version 1.0</strong> | Thomas Boutell et al. (IETF) | International Technical Standard, 1997 | <a href="https://doi.org/10.17487/RFC2083" target="_blank" rel="noopener">https://doi.org/10.17487/RFC2083</a> | <em>Supported Concepts:</em> PNG's five spatial prediction filters, alpha channel support, and DEFLATE lossless compression structure. | <em>Why Read:</em> The official technical standard for verifying how PNG removes spatial redundancy without quantization.</li>
+                <li><strong>WebP Compression Study</strong> | Google Developers | Official Technical Study, 2010 (updated) | <a href="https://developers.google.com/speed/webp/docs/webp_study" target="_blank" rel="noopener">https://developers.google.com/speed/webp/docs/webp_study</a> | <em>Supported Concepts:</em> Intra-frame prediction efficiency in WebP and file-size comparisons against JPEG and PNG at matched quality metrics. | <em>Why Read:</em> Provides large-scale empirical benchmarks showing the real-world bandwidth savings of modern web image formats.</li>
+                <li><strong>AV1 Image File Format (AVIF) Specification</strong> | Alliance for Open Media (AOMedia) | International Technical Standard (Current) | <a href="https://aomediacodec.github.io/av1-avif/" target="_blank" rel="noopener">https://aomediacodec.github.io/av1-avif/</a> | <em>Supported Concepts:</em> AVIF's AV1 intra-coding architecture, 10/12-bit color depth, and HDR support. | <em>Why Read:</em> A primary specification that directly shows how modern still-image formats adapt next-generation video codecs.</li>
+                <li><strong>Image file type and format guide</strong> | MDN Web Docs (Mozilla) | Official Technical Documentation (Continuously Updated) | <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" target="_blank" rel="noopener">https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types</a> | <em>Supported Concepts:</em> Practical trade-offs across JPEG, PNG, WebP, and AVIF, browser compatibility, and web deployment strategies. | <em>Why Read:</em> One of the most reliable web engineering guides for connecting compression theory to real-world format selection.</li>
             </ol>
         </section>
 
         <section>
-            <h2>與其他章節的關係</h2>
+            <h2>Connections to Other Chapters</h2>
             <ul>
-                <li><a href="section-1.html">第 1 章：壓縮基礎</a>：不論是 PNG 的 DEFLATE 或 JPEG 的最後階段，影像壓縮都必須建立在第 1 章介紹的<strong>資訊理論與熵編碼</strong>（如霍夫曼編碼與算術編碼）之上，透過機率分配長短位元碼來完成最終的位元縮減。</li>
-                <li><a href="section-3.html">第 3 章：影片壓縮</a>：WebP（源自 VP8）與 AVIF（源自 AV1）所採用的幀內預測與區塊轉換，本質上就是第 3 章影片編碼中<strong>關鍵幀（I-frame）</strong>的單張靜態應用；影片壓縮則會進一步加上跨畫面的時間域幀間預測。</li>
-                <li><a href="section-5.html">第 5 章：壓縮技術比較</a>：本章聚焦於四種圖片格式內部的預測、轉換與量化原理；若需對照檔案大小、編解碼運算需求、跨裝置相容性與完整實務選用指南，可進一步銜接第 5 章的跨媒體綜合評比。</li>
+                <li><a href="section-1.html">Chapter 1: Compression Fundamentals</a>: Whether in PNG's DEFLATE stage or the final step of JPEG, image compression relies directly on the <strong>information theory and entropy coding</strong> (such as Huffman and arithmetic coding) introduced in Chapter 1 to assign shorter bit codes to frequent symbols.</li>
+                <li><a href="section-3.html">Chapter 3: Video Compression</a>: The intra-frame prediction and block transforms used by WebP (from VP8) and AVIF (from AV1) are essentially single-image applications of the <strong>keyframes (I-frames)</strong> covered in Chapter 3, which video codecs then extend with temporal inter-frame prediction.</li>
+                <li><a href="section-5.html">Chapter 5: Compression Comparison</a>: While this chapter focuses on the internal prediction, transform, and quantization mechanisms of image formats, Chapter 5 expands into a cross-media comparison covering file size, computational load, compatibility, and practical selection guidelines.</li>
             </ul>
 
-            <h2>學習反思</h2>
-            <p>整理本章內容後，我理解到不同圖片副檔名背後其實是數學去冗餘與人眼視覺特性的精密取捨：PNG 靠空間預測與熵編碼保留完整像素，JPEG 透過 DCT 與量化捨去高頻細節，而 WebP 與 AVIF 進一步借鏡影片幀內預測來壓低殘差，過去我常誤以為檔案最小的格式就是最好，但深入比較後發現評估必須基於相同原圖與相近畫質，且要權衡編解碼運算成本——例如 AVIF 雖然壓縮率最高，但編碼運算負載與耗時明顯高於 JPEG，並不一定適合所有即時處理環境，此外，經查證 Google 官方的 WebP Compression Study [3]，在該研究測試條件與相同品質指標下，有失真 WebP 檔案平均比 JPEG 小約 25%–34%，無失真 WebP 也比 PNG 小約 26%，具體印證了新世代預測與熵編碼的壓縮效益。</p>
+            <h2>Learning Reflection</h2>
+            <p>Working on this chapter helped me see that image file formats are a careful trade-off between mathematical redundancy removal and human visual perception. PNG preserves every pixel through spatial prediction and entropy coding, JPEG drops high-frequency details via DCT and quantization, and WebP and AVIF borrow video intra-frame prediction to shrink residuals further. I used to assume that the smallest file format is always the best choice. However, fair comparisons must use the same source image at similar visual quality, and we must also weigh encoding cost—for example, AVIF achieves the highest compression but requires noticeably more encoding time and computing power than JPEG. Verified from Google's WebP Compression Study [3], lossy WebP images are on average 25%–34% smaller than comparable JPEG files, and lossless WebP is about 26% smaller than PNG.</p>
 
             <h2>AI and Source Use</h2>
-            <p>本頁面製作過程使用AI協助規劃章節架構、釐清 JPEG、PNG、WebP 與 AVIF 的編碼步驟差異，以及調整 HTML 排版與表格結構。文中所有技術原理、格式規格與實測數據皆已由本人親自查閱並核對 IEEE 論文 [1]、IETF RFC 2083 標準 [2]、Google Developers [3]、AOMedia 規格書 [4] 與 MDN Web Docs [5] 等來源後改寫完成，概念流程圖也由本人自行繪製。</p>
+            <p>AI was used during the preparation of this page to help organize the chapter outline, clarify differences across JPEG, PNG, WebP, and AVIF encoding steps, draft the initial flowchart structure, and refine HTML formatting and English phrasing. All technical explanations, format specifications, and benchmark figures were independently checked against the cited IEEE paper [1], IETF RFC 2083 standard [2], Google Developers study [3], AOMedia specification [4], and MDN Web Docs [5], and the concept diagram was manually edited and exported by the author.</p>
         </section>
     </main>
-    <footer>多媒體通訊導論期末專題學習網站｜第 2 章：影像壓縮（馬柏凱）</footer>
+    <footer>Introduction to Multimedia Communications Final Project | Chapter 2: Image Compression (Paul / 馬柏凱)</footer>
 </body>
 
 </html>
