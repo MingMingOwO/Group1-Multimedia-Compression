@@ -1,1 +1,239 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 4 章｜章節名稱待填｜多媒體學習站</title><link rel="stylesheet" href="style.css"></head><body><header><p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p><h1>第 4 章｜章節名稱待填</h1><nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav></header><main><section class="notice">這是填寫提示，請以自己的內容取代，並刪除未使用的提示。每頁需各自完成所有要求。</section><section><h2>章節主題與負責人</h2><p>章節名稱：待填｜姓名：待填｜學號：待填</p><h2>核心概念</h2><p>待填：用自己的話說明技術原理、重要概念及適用情境。</p><h2>自製概念圖</h2><p>待填：插入自製圖與圖說，註明使用的素材來源。例：&lt;img src="images/diagram.png" alt="圖的文字說明"&gt;</p><h2>比較或結構化摘要</h2><table><tr><th>比較項目</th><th>方法 A</th><th>方法 B</th></tr><tr><td>待填</td><td>待填</td><td>待填</td></tr></table><p>表格資料來源：待填。</p><h2>實際應用</h2><ol><li>案例一：待填；來源與支持的主張：待填。</li><li>案例二：待填；來源與支持的主張：待填。</li></ol></section><section><h2>延伸閱讀：至少五項附註資源</h2><p>每項須附完整標題、作者／組織、類型、年份（如有）、有效 DOI／網址、支持概念和閱讀理由。至少一項須為權威技術資料。</p><ol><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li></ol></section><section><h2>與其他章節的關係</h2><ul><li><a href="section-1.html">第 1 章</a>：待填兩者之間的具體概念關係。</li><li><a href="section-2.html">第 2 章</a>：待填兩者之間的具體概念關係。</li></ul><h2>學習反思</h2><p>待填：約 100–150 字；包含主要心得、一項限制或常見誤解、以及一項已查證的主張及其來源。</p><h2>AI and Source Use</h2><p>待填：使用的 AI 工具與用途；若未使用也請註明，並說明如何查證資料。</p></section></main><footer>期末專題學習網站範本 · 請以各組內容取代所有提示文字</footer></body></html>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Compression Comparison | 音訊壓縮格式比較</title>
+  <style>
+    @page {
+      size: A4 landscape;
+      margin: 1.5cm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 24px;
+      font-family: "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background-color: #f4f6f9;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      padding: 28px;
+    }
+
+    .header {
+      margin-bottom: 20px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 12px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: #111827;
+    }
+
+    .header p {
+      margin: 4px 0 0;
+      font-size: 0.95rem;
+      color: #6b7280;
+    }
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 820px;
+      font-size: 0.92rem;
+    }
+
+    thead th {
+      background-color: #1e293b;
+      color: #ffffff;
+      text-align: left;
+      padding: 14px 12px;
+      border: 1px solid #334155;
+      vertical-align: middle;
+      font-weight: 600;
+    }
+
+    thead th .sub {
+      display: block;
+      font-size: 0.85em;
+      font-weight: 400;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    tbody td {
+      padding: 14px 12px;
+      border: 1px solid #d1d5db;
+      vertical-align: top;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    tbody tr:hover {
+      background-color: #f1f5f9;
+    }
+
+    .format-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+
+    .en {
+      display: block;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+
+    .zh {
+      display: block;
+      color: #4b5563;
+      font-size: 0.9em;
+    }
+
+    .mono {
+      font-family: "Consolas", "SFMono-Regular", Menlo, Monaco, monospace;
+      font-size: 0.9em;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .container {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+        max-width: 100%;
+      }
+      thead th {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      tbody tr:nth-child(even) {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Audio Compression Formats Comparison</h1>
+      <p>音訊壓縮格式比較表（中英對照）</p>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 8%;">Format<span class="sub">格式</span></th>
+            <th style="width: 14%;">Sample rate<span class="sub">支援取樣率</span></th>
+            <th style="width: 20%;">Perceptual coding<span class="sub">感知編碼</span></th>
+            <th style="width: 16%;">Bitrate<span class="sub">位元率</span></th>
+            <th style="width: 23%;">Distortion<span class="sub">失真</span></th>
+            <th style="width: 19%;">Best suited for<span class="sub">最適用於</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="format-name">MP3</td>
+            <td class="mono">44.1/48/8-24kHZ</td>
+            <td>
+              <span class="en">Psychoacoustic model + Filter bank + MDCT</span>
+              <span class="zh">心理醫學模型+濾波器+MDCT</span>
+            </td>
+            <td class="mono">128/192/320 kbps</td>
+            <td>
+              <span class="en">Lossy (distortion occurs).<br>Occurs with overly complex audio, or at overly high or overly low bitrates.</span>
+              <span class="zh">會失真。<br>過度複雜、太高位元或太低位元。</span>
+            </td>
+            <td>
+              <span class="en">Almost all audio devices, mobile devices, and software applications</span>
+              <span class="zh">幾乎所有音訊設備、行動裝置、軟體應用程式</span>
+            </td>
+          </tr>
+          <tr>
+            <td class="format-name">AAC</td>
+            <td class="mono">8-96kHz</td>
+            <td>
+              <span class="en">Advanced psychoacoustic model + MDCT</span>
+              <span class="zh">進階心理醫學模型+MDCT</span>
+            </td>
+            <td class="mono">128-256 kbps</td>
+            <td>
+              <span class="en">Lossy (distortion occurs).<br>Lower distortion than MP3 at the same bitrate.</span>
+              <span class="zh">會失真。<br>但在同位元比較下比MP3低</span>
+            </td>
+            <td>
+              <span class="en">Commonly used in Apple products and in high-interference environments.</span>
+              <span class="zh">常用在APPLE的產品中，以及在干擾非常多的情況下使用。</span>
+            </td>
+          </tr>
+          <tr>
+            <td class="format-name">Opus</td>
+            <td class="mono">8/12/16/24/48kHz</td>
+            <td>
+              <span class="en">SILK + MDCT-based CELT</span>
+              <span class="zh">SILK+MDCT的CELT</span>
+            </td>
+            <td>
+              <span class="en">Speech: 16-64 kbps<br>Music: 96-160 kbps</span>
+              <span class="zh">語音:16-64kbps<br>音樂:96-160kbps</span>
+            </td>
+            <td>
+              <span class="en">Lossy (distortion occurs).<br>Distortion may occur at extremely low bitrates.</span>
+              <span class="zh">會失真。<br>極低位元的情況下會有失真的可能</span>
+            </td>
+            <td>
+              <span class="en">Low-latency voice calls, VoIP, and video calls</span>
+              <span class="zh">低延遲的語音通話、網路語音、視訊通話</span>
+            </td>
+          </tr>
+          <tr>
+            <td class="format-name">FLAC</td>
+            <td class="mono">44.1-192kHz</td>
+            <td>
+              <span class="en">None</span>
+              <span class="zh">無</span>
+            </td>
+            <td class="mono">CD:700-1100kbps<br>Hi-Res:2000-4500+kbps</td>
+            <td>
+              <span class="en">None (Lossless)</span>
+              <span class="zh">無</span>
+            </td>
+            <td>
+              <span class="en">Listening to full-quality audio and archiving</span>
+              <span class="zh">聆聽完整音質的作品、典藏</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
