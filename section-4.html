@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Audio Compression Comparison | 音訊壓縮格式比較</title>
+  <title>Audio Compression Formats Comparison</title>
   <style>
     @page {
       size: A4 landscape;
@@ -17,7 +17,7 @@
     body {
       margin: 0;
       padding: 32px 24px;
-      font-family: "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: #f4f6f9;
       color: #1f2937;
       line-height: 1.6;
@@ -44,12 +44,6 @@
       color: #111827;
     }
 
-    .header p {
-      margin: 4px 0 0;
-      font-size: 0.95rem;
-      color: #6b7280;
-    }
-
     .table-wrapper {
       width: 100%;
       overflow-x: auto;
@@ -72,18 +66,11 @@
       font-weight: 600;
     }
 
-    thead th .sub {
-      display: block;
-      font-size: 0.85em;
-      font-weight: 400;
-      color: #cbd5e1;
-      margin-top: 2px;
-    }
-
     tbody td {
       padding: 14px 12px;
       border: 1px solid #d1d5db;
       vertical-align: top;
+      color: #111827;
     }
 
     tbody tr:nth-child(even) {
@@ -99,18 +86,6 @@
       font-size: 1rem;
       color: #0f172a;
       white-space: nowrap;
-    }
-
-    .en {
-      display: block;
-      color: #111827;
-      margin-bottom: 6px;
-    }
-
-    .zh {
-      display: block;
-      color: #4b5563;
-      font-size: 0.9em;
     }
 
     .mono {
@@ -144,92 +119,52 @@
   <div class="container">
     <div class="header">
       <h1>Audio Compression Formats Comparison</h1>
-      <p>音訊壓縮格式比較表（中英對照）</p>
     </div>
 
     <div class="table-wrapper">
       <table>
         <thead>
           <tr>
-            <th style="width: 8%;">Format<span class="sub">格式</span></th>
-            <th style="width: 14%;">Sample rate<span class="sub">支援取樣率</span></th>
-            <th style="width: 20%;">Perceptual coding<span class="sub">感知編碼</span></th>
-            <th style="width: 16%;">Bitrate<span class="sub">位元率</span></th>
-            <th style="width: 23%;">Distortion<span class="sub">失真</span></th>
-            <th style="width: 19%;">Best suited for<span class="sub">最適用於</span></th>
+            <th style="width: 8%;">Format</th>
+            <th style="width: 14%;">Sample rate</th>
+            <th style="width: 20%;">Perceptual coding</th>
+            <th style="width: 16%;">Bitrate</th>
+            <th style="width: 23%;">Distortion</th>
+            <th style="width: 19%;">Best suited for</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td class="format-name">MP3</td>
-            <td class="mono">44.1/48/8-24kHZ</td>
-            <td>
-              <span class="en">Psychoacoustic model + Filter bank + MDCT</span>
-              <span class="zh">心理醫學模型+濾波器+MDCT</span>
-            </td>
+            <td class="mono">44.1/48/8-24kHz</td>
+            <td>Psychoacoustic model + Filter bank + MDCT</td>
             <td class="mono">128/192/320 kbps</td>
-            <td>
-              <span class="en">Lossy (distortion occurs).<br>Occurs with overly complex audio, or at overly high or overly low bitrates.</span>
-              <span class="zh">會失真。<br>過度複雜、太高位元或太低位元。</span>
-            </td>
-            <td>
-              <span class="en">Almost all audio devices, mobile devices, and software applications</span>
-              <span class="zh">幾乎所有音訊設備、行動裝置、軟體應用程式</span>
-            </td>
+            <td>Lossy (distortion occurs).<br>Occurs with overly complex audio, or at overly high or overly low bitrates.</td>
+            <td>Almost all audio devices, mobile devices, and software applications</td>
           </tr>
           <tr>
             <td class="format-name">AAC</td>
             <td class="mono">8-96kHz</td>
-            <td>
-              <span class="en">Advanced psychoacoustic model + MDCT</span>
-              <span class="zh">進階心理醫學模型+MDCT</span>
-            </td>
+            <td>Advanced psychoacoustic model + MDCT</td>
             <td class="mono">128-256 kbps</td>
-            <td>
-              <span class="en">Lossy (distortion occurs).<br>Lower distortion than MP3 at the same bitrate.</span>
-              <span class="zh">會失真。<br>但在同位元比較下比MP3低</span>
-            </td>
-            <td>
-              <span class="en">Commonly used in Apple products and in high-interference environments.</span>
-              <span class="zh">常用在APPLE的產品中，以及在干擾非常多的情況下使用。</span>
-            </td>
+            <td>Lossy (distortion occurs).<br>Lower distortion than MP3 at the same bitrate.</td>
+            <td>Commonly used in Apple products and in high-interference environments.</td>
           </tr>
           <tr>
             <td class="format-name">Opus</td>
             <td class="mono">8/12/16/24/48kHz</td>
-            <td>
-              <span class="en">SILK + MDCT-based CELT</span>
-              <span class="zh">SILK+MDCT的CELT</span>
-            </td>
-            <td>
-              <span class="en">Speech: 16-64 kbps<br>Music: 96-160 kbps</span>
-              <span class="zh">語音:16-64kbps<br>音樂:96-160kbps</span>
-            </td>
-            <td>
-              <span class="en">Lossy (distortion occurs).<br>Distortion may occur at extremely low bitrates.</span>
-              <span class="zh">會失真。<br>極低位元的情況下會有失真的可能</span>
-            </td>
-            <td>
-              <span class="en">Low-latency voice calls, VoIP, and video calls</span>
-              <span class="zh">低延遲的語音通話、網路語音、視訊通話</span>
-            </td>
+            <td>SILK + MDCT-based CELT</td>
+            <td class="mono">Speech: 16-64 kbps<br>Music: 96-160 kbps</td>
+            <td>Lossy (distortion occurs).<br>Distortion may occur at extremely low bitrates.</td>
+            <td>Low-latency voice calls, VoIP, and video calls</td>
           </tr>
           <tr>
             <td class="format-name">FLAC</td>
             <td class="mono">44.1-192kHz</td>
-            <td>
-              <span class="en">None</span>
-              <span class="zh">無</span>
-            </td>
-            <td class="mono">CD:700-1100kbps<br>Hi-Res:2000-4500+kbps</td>
-            <td>
-              <span class="en">None (Lossless)</span>
-              <span class="zh">無</span>
-            </td>
-            <td>
-              <span class="en">Listening to full-quality audio and archiving</span>
-              <span class="zh">聆聽完整音質的作品、典藏</span>
-            </td>
+            <td>None</td>
+            <td class="mono">CD: 700-1100 kbps<br>Hi-Res: 2000-4500+ kbps</td>
+            <td>None (Lossless)</td>
+            <td>Listening to full-quality audio and archiving</td>
           </tr>
         </tbody>
       </table>
