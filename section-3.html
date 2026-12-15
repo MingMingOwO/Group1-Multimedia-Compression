@@ -1,1 +1,218 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 3 章｜章節名稱待填｜多媒體學習站</title><link rel="stylesheet" href="style.css"></head><body><header><p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p><h1>第 3 章｜章節名稱待填</h1><nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav></header><main><section class="notice">這是填寫提示，請以自己的內容取代，並刪除未使用的提示。每頁需各自完成所有要求。</section><section><h2>章節主題與負責人</h2><p>章節名稱：待填｜姓名：待填｜學號：待填</p><h2>核心概念</h2><p>待填：用自己的話說明技術原理、重要概念及適用情境。</p><h2>自製概念圖</h2><p>待填：插入自製圖與圖說，註明使用的素材來源。例：&lt;img src="images/diagram.png" alt="圖的文字說明"&gt;</p><h2>比較或結構化摘要</h2><table><tr><th>比較項目</th><th>方法 A</th><th>方法 B</th></tr><tr><td>待填</td><td>待填</td><td>待填</td></tr></table><p>表格資料來源：待填。</p><h2>實際應用</h2><ol><li>案例一：待填；來源與支持的主張：待填。</li><li>案例二：待填；來源與支持的主張：待填。</li></ol></section><section><h2>延伸閱讀：至少五項附註資源</h2><p>每項須附完整標題、作者／組織、類型、年份（如有）、有效 DOI／網址、支持概念和閱讀理由。至少一項須為權威技術資料。</p><ol><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li></ol></section><section><h2>與其他章節的關係</h2><ul><li><a href="section-1.html">第 1 章</a>：待填兩者之間的具體概念關係。</li><li><a href="section-2.html">第 2 章</a>：待填兩者之間的具體概念關係。</li></ul><h2>學習反思</h2><p>待填：約 100–150 字；包含主要心得、一項限制或常見誤解、以及一項已查證的主張及其來源。</p><h2>AI and Source Use</h2><p>待填：使用的 AI 工具與用途；若未使用也請註明，並說明如何查證資料。</p></section></main><footer>期末專題學習網站範本 · 請以各組內容取代所有提示文字</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Fundamentals, coding architectures, and modern standards of video compression.">
+  <title>Video Compression | Section 3</title>
+  <style>
+    :root{--ink:#252a2b;--muted:#687174;--paper:#f6f3ed;--card:#fffefa;--accent:#bd684d;--accent2:#dfb49e;--line:#e7dfd5;--dark:#202829}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:86px}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    header{background:radial-gradient(circle at 85% 20%,#59463d 0,transparent 35%),linear-gradient(125deg,#202829,#343c3b);color:#fff;padding:58px max(24px,calc((100vw - 1160px)/2)) 54px}
+    .eyebrow{letter-spacing:.16em;text-transform:uppercase;color:#e4b9a5;font-size:.76rem;font-weight:700}
+    .report-title{font-size:clamp(2.2rem,5vw,4.3rem);line-height:1.08;max-width:900px;margin:18px 0;color:#fff}
+    .subtitle{max-width:850px;color:#e4e6e1;font-size:1.08rem}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+    .pill{border:1px solid #78807c;border-radius:99px;padding:6px 12px;color:#f2e9df;font-size:.83rem}
+    .layout{max-width:1160px;margin:34px auto;padding:0 22px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:30px}
+    aside{position:sticky;top:22px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 8px 28px #3c30200b}
+    aside strong{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 12px}
+    aside a{display:block;text-decoration:none;color:#4b5554;padding:8px 10px;border-radius:8px;font-size:.92rem}
+    aside a:hover{background:#f3e8df;color:#8d4937}
+    main{min-width:0}
+    main>h2{font-size:1.75rem;line-height:1.25;margin:54px 0 18px;padding-top:8px;border-top:2px solid var(--accent2)}
+    main>h2:first-child{margin-top:0}
+    h3{font-size:1.2rem;margin:30px 0 10px;color:#8c4e3b}
+    p{margin:12px 0;color:#3f4848}
+    ul{padding-left:24px}
+    li{margin:8px 0;color:#3f4848}
+    .table-wrap{overflow-x:auto;margin:20px 0 28px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+    table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:560px}
+    th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{background:#eee5dc;color:#57483f;font-weight:700}
+    tr:last-child td{border-bottom:0}
+    .note{background:#f3e8df;border-left:4px solid var(--accent);padding:13px 16px;margin:20px 0;border-radius:0 8px 8px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+    .card b{display:block;color:#8c4e3b}
+    .diagram-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:20px 0;text-align:center}
+    .diagram-caption{font-size:.86rem;color:var(--muted);margin-top:10px}
+    a{color:#9b543e}
+    footer{margin-top:70px;padding:30px 22px;text-align:center;background:var(--dark);color:#c8ceca;font-size:.86rem}
+    @media(max-width:850px){.layout{display:block;margin:22px auto} aside{position:static;margin-bottom:26px;display:flex;flex-wrap:wrap;gap:4px} aside strong{width:100%} aside a{padding:6px 9px} header{padding:42px 24px} .cards{grid-template-columns:1fr}}
+    @media print{aside{display:none} .layout{display:block;max-width:none} body{background:white} header{print-color-adjust:exact}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Multimedia Communications / Final Project</div>
+    <h1 class="report-title">Video Compression</h1>
+    <p class="subtitle">How modern video codecs shrink massive raw image sequences using spatial prediction, motion compensation, transform coding, and entropy encoding.</p>
+    <div class="meta">
+      <span class="pill">Section 3</span>
+      <span class="pill">Author: Ting-Fu Kuo (郭庭輔)</span>
+      <span class="pill">H.264 · H.265/HEVC · AV1</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <strong>Section navigation</strong>
+      <a href="#core-ideas">Core Ideas</a>
+      <a href="#frame-types">I, P, and B Frames</a>
+      <a href="#pipeline">Coding Pipeline</a>
+      <a href="#standards">Standards Comparison</a>
+      <a href="#applications">Real-World Uses</a>
+      <a href="#connections">Chapter Connections</a>
+      <a href="#references">Further Reading</a>
+      <a href="#reflection">Reflection &amp; AI Use</a>
+    </aside>
+
+    <main>
+      <h2 id="core-ideas">Core Ideas</h2>
+      <p>Uncompressed digital video requires enormous bandwidth and storage. For example, a raw 1080p video at 60 frames per second with 24-bit color demands nearly <strong>3 Gbps</strong>—over 22 GB per minute. <strong>Video Compression</strong> makes streaming, broadcasting, and mobile video recording possible by removing two main types of redundancy:</p>
+
+      <div class="cards">
+        <div class="card">
+          <b>Spatial Redundancy</b>
+          Neighboring pixels within the <em>same frame</em> often share similar colors and brightness, allowing blocks to be predicted from adjacent pixels.
+        </div>
+        <div class="card">
+          <b>Temporal Redundancy</b>
+          Consecutive frames over <em>time</em> share almost identical backgrounds; only moving objects or camera shifts need to be updated.
+        </div>
+        <div class="card">
+          <b>Psychovisual Redundancy</b>
+          Human eyes are more sensitive to brightness (luma) than fine color details (chroma), allowing chroma subsampling (4:2:0) and quantization.
+        </div>
+      </div>
+
+      <p>Unlike still images, video relies heavily on <strong>Motion Estimation (ME)</strong> and <strong>Motion Compensation (MC)</strong>. Instead of storing every frame as a complete picture, the encoder divides each frame into blocks (Macroblocks or Coding Tree Units), searches reference frames for matching blocks, and records only a compact <strong>Motion Vector (MV)</strong> along with the small difference (residual error).</p>
+
+      <h2 id="frame-types">Frame Types: I, P, and B Frames</h2>
+      <p>Video encoders organize frames into a repeating sequence called a <strong>Group of Pictures (GOP)</strong>, balancing compression efficiency against random-access seek speed:</p>
+      <ul>
+        <li><strong>I-Frame (Intra-coded Frame):</strong> Compressed independently like a standalone JPEG image using only spatial prediction. It requires the most bits but serves as an anchor point for video seeking and error recovery.</li>
+        <li><strong>P-Frame (Predicted Frame):</strong> Uses forward motion compensation from a previous I- or P-frame. It stores only motion vectors and residual differences, making it much smaller than an I-frame.</li>
+        <li><strong>B-Frame (Bi-directional Predicted Frame):</strong> Predicts blocks using <em>both</em> past and future reference frames. It achieves the highest compression efficiency, though it introduces slight decoding delay because future frames must be decoded first.</li>
+      </ul>
+
+      <h2 id="pipeline">Hybrid Video Coding Pipeline</h2>
+      <p>Almost all modern video standards (including H.264, HEVC, and AV1) follow a <strong>Hybrid Block-Based Coding</strong> architecture combining prediction, transform, quantization, and entropy coding:</p>
+
+      <div class="diagram-box">
+        <svg viewBox="0 0 760 210" width="100%" style="max-width:720px;height:auto" role="img" aria-label="Hybrid Video Encoder Pipeline Diagram">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c4e3b"/>
+            </marker>
+          </defs>
+          <!-- Boxes -->
+          <rect x="10" y="30" width="115" height="54" rx="8" fill="#eee5dc" stroke="#bd684d" stroke-width="1.5"/>
+          <text x="67" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#252a2b">Raw Video</text>
+          <text x="67" y="70" font-size="11" text-anchor="middle" fill="#57483f">YUV 4:2:0 Blocks</text>
+
+          <rect x="155" y="30" width="130" height="54" rx="8" fill="#fffefa" stroke="#bd684d" stroke-width="1.5"/>
+          <text x="220" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#8c4e3b">Prediction</text>
+          <text x="220" y="70" font-size="11" text-anchor="middle" fill="#3f4848">Intra / Motion (ME)</text>
+
+          <rect x="315" y="30" width="125" height="54" rx="8" fill="#fffefa" stroke="#bd684d" stroke-width="1.5"/>
+          <text x="377" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#8c4e3b">Transform</text>
+          <text x="377" y="70" font-size="11" text-anchor="middle" fill="#3f4848">DCT / DST Residual</text>
+
+          <rect x="470" y="30" width="125" height="54" rx="8" fill="#fffefa" stroke="#bd684d" stroke-width="1.5"/>
+          <text x="532" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#8c4e3b">Quantization</text>
+          <text x="532" y="70" font-size="11" text-anchor="middle" fill="#3f4848">Drop High-Freq Loss</text>
+
+          <rect x="625" y="30" width="125" height="54" rx="8" fill="#202829" stroke="#202829" stroke-width="1.5"/>
+          <text x="687" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">Entropy Coding</text>
+          <text x="687" y="70" font-size="11" text-anchor="middle" fill="#e4b9a5">CABAC Bitstream</text>
+
+          <!-- Feedback loop -->
+          <rect x="315" y="135" width="280" height="48" rx="8" fill="#f3e8df" stroke="#dfb49e" stroke-width="1.5"/>
+          <text x="455" y="156" font-size="12" font-weight="700" text-anchor="middle" fill="#57483f">In-Loop Reconstruction &amp; Deblocking Filter</text>
+          <text x="455" y="172" font-size="11" text-anchor="middle" fill="#687174">Decoded Picture Buffer (Reference Frames)</text>
+
+          <!-- Arrows -->
+          <line x1="125" y1="57" x2="150" y2="57" stroke="#8c4e3b" stroke-width="1.6" marker-end="url(#arrow)"/>
+          <line x1="285" y1="57" x2="310" y2="57" stroke="#8c4e3b" stroke-width="1.6" marker-end="url(#arrow)"/>
+          <line x1="440" y1="57" x2="465" y2="57" stroke="#8c4e3b" stroke-width="1.6" marker-end="url(#arrow)"/>
+          <line x1="595" y1="57" x2="620" y2="57" stroke="#8c4e3b" stroke-width="1.6" marker-end="url(#arrow)"/>
+          <path d="M 532 84 L 532 130" stroke="#8c4e3b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+          <path d="M 315 159 L 220 159 L 220 89" fill="none" stroke="#8c4e3b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+        </svg>
+        <div class="diagram-caption">Figure 1: Hybrid block-based video encoder pipeline featuring motion compensation, transform quantization, entropy coding, and an internal reconstruction loop (SVG).</div>
+      </div>
+
+      <h2 id="standards">Major Video Coding Standards Comparison</h2>
+      <p>Over the past two decades, video compression standards have evolved to support higher resolutions (4K/8K) and streaming efficiency through larger, more flexible block partitions and smarter entropy coding:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Standard</th>
+              <th>Release &amp; Organization</th>
+              <th>Block Structure</th>
+              <th>Bitrate Savings &amp; Key Advances</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>H.264 / AVC</b></td>
+              <td>2003 (ITU-T &amp; ISO/IEC MPEG)</td>
+              <td>Fixed 16×16 Macroblocks (split down to 4×4)</td>
+              <td>Baseline modern standard; introduced multi-frame reference, 4×4 integer DCT, and CABAC entropy coding.</td>
+            </tr>
+            <tr>
+              <td><b>H.265 / HEVC</b></td>
+              <td>2013 (ITU-T &amp; ISO/IEC MPEG)</td>
+              <td>Coding Tree Units (CTU) up to 64×64</td>
+              <td>~40–50% lower bitrate than H.264 at equal visual quality; added 35 intra-prediction modes and SAO filtering.</td>
+            </tr>
+            <tr>
+              <td><b>AV1</b></td>
+              <td>2018 (Alliance for Open Media)</td>
+              <td>Superblocks up to 128×128</td>
+              <td>Royalty-free open standard; ~20–30% more efficient than HEVC using directional intra modes and film grain synthesis.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note">
+        <b>Rate-Distortion Trade-off:</b> Lowering the quantization step size (QP) preserves sharper textures but increases bitrate; raising QP reduces file size at the risk of <em>blocking artifacts</em> or <em>banding</em>. Modern encoders optimize this balance using Rate-Distortion Optimization (RDO).
+      </div>
+
+      <h2 id="applications">Real-World Uses</h2>
+      <ul>
+        <li><strong>Adaptive Bitrate Streaming (YouTube &amp; Netflix):</strong> Platforms encode the same video into multiple resolutions and bitrates using H.264, HEVC, and AV1 (via DASH/HLS protocols). Your player dynamically switches streams based on real-time network speed to prevent buffering.</li>
+        <li><strong>Real-Time Video Conferencing (Zoom, Teams, WebRTC):</strong> Video calls use low-delay configurations (avoiding B-frames so there is no future-frame wait) and Temporal Scalability (SVC) to drop frame rates smoothly when mobile connections weaken.</li>
+        <li><strong>4K Ultra-HD Broadcasting &amp; Smartphones:</strong> Modern smartphones record 4K 60fps HDR video directly in HEVC (H.265) using dedicated hardware encoder chips, keeping file sizes manageable without draining battery life.</li>
+      </ul>
+
+      <h2 id="connections">Connection to Other Sections</h2>
+      <p>Video compression directly extends the principles introduced in earlier chapters. It applies <strong>Shannon Entropy and Huffman/Arithmetic coding</strong> from <em>Section 1 (Compression Fundamentals)</em> during the final CABAC stage, and builds upon <strong>2D DCT and quantization</strong> from <em>Section 2 (Image Compression)</em> for every I-frame and residual block—adding the temporal dimension of motion estimation across frames.</p>
+
+      <h2 id="references">Further Reading</h2>
+      <ul>
+        <li>Wiegand, T., Sullivan, G. J., Bjontegaard, G., &amp; Luthra, A. (2003). <i>Overview of the H.264/AVC Video Coding Standard.</i> IEEE Transactions on Circuits and Systems for Video Technology. <a href="https://doi.org/10.1109/TCSVT.2003.815165" target="_blank" rel="noopener">DOI: 10.1109/TCSVT.2003.815165</a></li>
+        <li>Sullivan, G. J., Ohm, J.-R., Han, W.-J., &amp; Wiegand, T. (2012). <i>Overview of the High Efficiency Video Coding (HEVC) Standard.</i> IEEE Transactions on Circuits and Systems for Video Technology. <a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener">DOI: 10.1109/TCSVT.2012.2221191</a></li>
+        <li>ITU-T. (2023). <i>Recommendation H.265: High efficiency video coding.</i> International Telecommunication Union. <a href="https://www.itu.int/rec/T-REC-H.265" target="_blank" rel="noopener">Official ITU-T Standard</a></li>
+        <li>Han, J. et al. (2021). <i>A Technical Overview of AV1.</i> Proceedings of the IEEE, 109(9), 1435–1462. <a href="https://doi.org/10.1109/JPROC.2021.3058584" target="_blank" rel="noopener">DOI: 10.1109/JPROC.2021.3058584</a></li>
+        <li>Richardson, I. E. (2010). <i>The H.264 Advanced Video Compression Standard (2nd ed.).</i> John Wiley &amp; Sons. <a href="https://doi.org/10.1002/9780470989418" target="_blank" rel="noopener">DOI: 10.1002/9780470989418</a></li>
+      </ul>
+
+      <h2 id="reflection">Learning Reflection &amp; AI Use</h2>
+      <p>Studying video compression revealed why video achieves dramatically higher compression ratios (often 100:1 or more) than standalone images: consecutive frames rarely change completely. Understanding how motion vectors reuse blocks from past and future frames—and why real-time video calls avoid B-frames to eliminate latency—connected abstract signal processing concepts directly to everyday streaming tools.</p>
+      <p><strong>AI and Source Use:</strong> Google Gemini was used to structure the HTML/CSS layout based on the group template, draft the SVG encoder pipeline diagram, and refine the English explanations. All codec specifications, block sizes, and the five IEEE/ITU-T reference links were verified against official standards and lecture materials.</p>
+    </main>
+  </div>
+
+  <footer>
+    Multimedia Communications · Final Group Project · Section 3: Video Compression
+  </footer>
+</body>
+</html>
