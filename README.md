@@ -1,4 +1,5 @@
 # Multimedia Learning Hub: Final Group Project
+**Project Website / 期末專題報告網站：** [View the Multimedia Learning Hub](https://mingmingowo.github.io/Group1-Multimedia-Compression/)
 # 多媒體學習網站：期末小組專題
 
 This guide explains what your group website should contain and how to publish it with GitHub Pages. The example below is an outline, not a completed report. Follow the instructor's original instructions and any later announcements for the assigned topic and detailed coverage.
