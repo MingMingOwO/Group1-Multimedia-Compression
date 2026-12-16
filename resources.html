@@ -1,11 +1,10 @@
-
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>小組資源庫｜多媒體學習站</title>
+    <title>Resource Library | Multimedia Learning Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -13,14 +12,11 @@
 
 <header>
     <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
-    <h1>小組資源庫 | Resource Library</h1>
-
+    <h1>Resource Library</h1>
     <nav>
-        <a href="index.html">首頁</a>
-        <a href="requirements.html">作業要求</a>
-        <a href="github-guide.html">GitHub 教學</a>
-        <a href="resources.html">資源庫</a>
-        <a href="contributions.html">分工紀錄</a>
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <a href="contributions.html">Contributions</a>
     </nav>
 </header>
 
@@ -28,562 +24,376 @@
 
     <section>
         <h2>Resource Library Overview</h2>
-
         <p>
-            This resource library collects the academic publications,
-            technical specifications, tutorials, documentation,
-            and practical resources used by Group 1 in the
-            Multimedia Compression project.
-        </p>
-
-        <p>
-            Resources are organized by category.
-            Duplicate references may be combined.
-            Each student must also maintain at least five
-            annotated resources on their individual technical page.
-        </p>
-
-        <p>
-            This is a preliminary resource library.
-            Additional references will be contributed by team members
-            and verified before the final submission.
+            This shared resource library consolidates all peer-reviewed academic publications, international technical standards, official specifications, and developer documentation cited across Sections 1 through 6 of Group 1's <strong>Multimedia Compression</strong> project. Every entry has been verified against primary sources and annotated with its supported technical concepts.
         </p>
     </section>
 
     <!-- Category 1 -->
-
     <section>
-
-        <h2>1. 論文與標準 | Publications and Standards</h2>
+        <h2>1. Academic Publications and International Standards</h2>
 
         <article>
-
-            <h3>HTTP Live Streaming (RFC 8216)</h3>
-
-            <p><strong>Authors:</strong> Roger Pantos and William May</p>
-
-            <p><strong>Year:</strong> 2017</p>
-
-            <p>
-                <strong>Resource Type:</strong>
-                Technical specification, Informational RFC
-            </p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://www.rfc-editor.org/rfc/rfc8216"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the technical specification
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                HTTP Live Streaming, media segments,
-                playlists, and variant streams.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Provides an authoritative technical reference
-                for understanding how HLS organizes
-                and delivers multimedia streams.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-6.html">
-                    Section 6: Applications and Emerging Developments
-                </a>
-            </p>
-
+            <h3>A Mathematical Theory of Communication</h3>
+            <p><strong>Author:</strong> Claude E. Shannon (Bell System Technical Journal)</p>
+            <p><strong>Year:</strong> 1948</p>
+            <p><strong>Resource Type:</strong> Peer-Reviewed Journal Article</p>
+            <p><strong>Link / DOI:</strong> <a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/j.1538-7305.1948.tb01338.x</a></p>
+            <p><strong>Concept Supported:</strong> Shannon Entropy and the theoretical lower bound of lossless data compression.</p>
+            <p><strong>Annotation:</strong> Foundational paper establishing information theory and proving the minimum average bit rate achievable by any lossless code.</p>
+            <p><strong>Related Section:</strong> <a href="section-1.html">Section 1: Compression Fundamentals</a></p>
         </article>
 
         <hr>
 
         <article>
-
-            <h3>AV1 Video Codec</h3>
-
-            <p>
-                <strong>Organization:</strong>
-                Alliance for Open Media
-            </p>
-
-            <p><strong>Year:</strong> Not specified in this draft</p>
-
-            <p>
-                <strong>Resource Type:</strong>
-                Official technical specification resources
-            </p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://aomedia.org/av1/"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the official AV1 resources
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                Modern video codecs and emerging
-                video compression technologies.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Provides official technical resources
-                for understanding AV1 and the development
-                of modern video compression technologies.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-6.html">
-                    Section 6: Applications and Emerging Developments
-                </a>
-            </p>
-
+            <h3>A Method for the Construction of Minimum-Redundancy Codes</h3>
+            <p><strong>Author:</strong> David A. Huffman (Proceedings of the IRE)</p>
+            <p><strong>Year:</strong> 1952</p>
+            <p><strong>Resource Type:</strong> Peer-Reviewed Journal Article</p>
+            <p><strong>Link / DOI:</strong> <a href="https://doi.org/10.1109/JRPROC.1952.273898" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/JRPROC.1952.273898</a></p>
+            <p><strong>Concept Supported:</strong> Coding redundancy and optimal prefix-free variable-length entropy codes.</p>
+            <p><strong>Annotation:</strong> Demonstrates how to construct minimum-redundancy binary codes based on symbol probabilities, widely used in DEFLATE, PNG, and JPEG.</p>
+            <p><strong>Related Section:</strong> <a href="section-1.html">Section 1: Compression Fundamentals</a></p>
         </article>
 
         <hr>
 
         <article>
-
-            <h3>The JPEG Still Picture Compression Standard</h3>
-
-            <p><strong>Author:</strong> Gregory K. Wallace</p>
-
+            <h3>ITU-T Recommendation T.81 (ISO/IEC 10918-1): Digital Compression and Coding of Continuous-Tone Still Images</h3>
+            <p><strong>Organization:</strong> International Telecommunication Union (ITU-T) &amp; ISO/IEC</p>
             <p><strong>Year:</strong> 1992</p>
-
-            <p>
-                <strong>Resource Type:</strong>
-                Academic Paper (IEEE Transactions on Consumer Electronics)
-            </p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://doi.org/10.1109/30.125072"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the IEEE paper (DOI)
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                8×8 Discrete Cosine Transform (DCT), quantization tables,
-                and Huffman entropy coding in lossy image compression.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Written by the chair of the JPEG committee, this foundational paper
-                explains the mathematical basis and pipeline of the JPEG standard.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-2.html">
-                    Section 2: Image Compression
-                </a>
-            </p>
-
+            <p><strong>Resource Type:</strong> International Technical Standard</p>
+            <p><strong>Link / DOI:</strong> <a href="https://www.itu.int/rec/T-REC-T.81" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-T.81</a></p>
+            <p><strong>Concept Supported:</strong> Color conversion, 8×8 Discrete Cosine Transform (DCT), quantization tables, and entropy coding in JPEG.</p>
+            <p><strong>Annotation:</strong> Official international standard specifying the complete baseline and extended JPEG still-image coding pipeline.</p>
+            <p><strong>Related Section:</strong> <a href="section-1.html">Section 1: Compression Fundamentals</a></p>
         </article>
 
         <hr>
 
         <article>
+            <h3>The JPEG Still Picture Compression Standard</h3>
+            <p><strong>Author:</strong> Gregory K. Wallace (IEEE Transactions on Consumer Electronics)</p>
+            <p><strong>Year:</strong> 1992</p>
+            <p><strong>Resource Type:</strong> Peer-Reviewed Academic Paper</p>
+            <p><strong>Link / DOI:</strong> <a href="https://doi.org/10.1109/30.125072" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/30.125072</a></p>
+            <p><strong>Concept Supported:</strong> 8×8 DCT frequency transformation, quantization tables, and Huffman coding in lossy image compression.</p>
+            <p><strong>Annotation:</strong> Written by the chair of the JPEG committee, explaining the mathematical pipeline and perceptual design of JPEG.</p>
+            <p><strong>Related Section:</strong> <a href="section-2.html">Section 2: Image Compression</a></p>
+        </article>
 
+        <hr>
+
+        <article>
             <h3>RFC 2083: PNG (Portable Network Graphics) Specification Version 1.0</h3>
-
             <p><strong>Authors:</strong> Thomas Boutell et al. (IETF)</p>
-
             <p><strong>Year:</strong> 1997</p>
-
-            <p>
-                <strong>Resource Type:</strong>
-                International Technical Standard (Informational RFC)
-            </p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://doi.org/10.17487/RFC2083"
-                   target="_blank" rel="noopener noreferrer">
-                    Read RFC 2083 (DOI)
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                PNG's five spatial prediction filters (None, Sub, Up, Average, Paeth),
-                alpha transparency, and DEFLATE lossless compression.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Official technical specification verifying how PNG removes spatial
-                redundancy without destructive quantization.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-2.html">
-                    Section 2: Image Compression
-                </a>
-            </p>
-
+            <p><strong>Resource Type:</strong> International Technical Standard (Informational RFC)</p>
+            <p><strong>Link / DOI:</strong> <a href="https://doi.org/10.17487/RFC2083" target="_blank" rel="noopener noreferrer">https://doi.org/10.17487/RFC2083</a></p>
+            <p><strong>Concept Supported:</strong> PNG's five spatial prediction filters (None, Sub, Up, Average, Paeth), alpha transparency, and DEFLATE compression.</p>
+            <p><strong>Annotation:</strong> Official technical standard verifying how PNG removes spatial redundancy without destructive quantization.</p>
+            <p><strong>Related Section:</strong> <a href="section-2.html">Section 2: Image Compression</a></p>
         </article>
 
         <hr>
 
         <article>
-
             <h3>AV1 Image File Format (AVIF) Specification</h3>
-
-            <p>
-                <strong>Organization:</strong>
-                Alliance for Open Media (AOMedia)
-            </p>
-
-            <p><strong>Year:</strong> Current specification (continuously maintained)</p>
-
-            <p>
-                <strong>Resource Type:</strong>
-                International Technical Standard
-            </p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://aomediacodec.github.io/av1-avif/"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the AVIF specification
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                AV1-based intra-frame coding for still images, 10/12-bit color depth,
-                and HDR image support.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Primary open specification demonstrating how modern still-image formats
-                adapt next-generation video keyframe compression.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-2.html">
-                    Section 2: Image Compression
-                </a>
-            </p>
-
+            <p><strong>Organization:</strong> Alliance for Open Media (AOMedia)</p>
+            <p><strong>Year:</strong> Continuously Maintained</p>
+            <p><strong>Resource Type:</strong> International Technical Standard</p>
+            <p><strong>Link / DOI:</strong> <a href="https://aomediacodec.github.io/av1-avif/" target="_blank" rel="noopener noreferrer">https://aomediacodec.github.io/av1-avif/</a></p>
+            <p><strong>Concept Supported:</strong> AV1-based intra-frame coding for still images, 10/12-bit color depth, and HDR image support.</p>
+            <p><strong>Annotation:</strong> Primary open specification demonstrating how modern still-image formats adapt next-generation video keyframe compression.</p>
+            <p><strong>Related Section:</strong> <a href="section-2.html">Section 2: Image Compression</a></p>
         </article>
 
-        <!-- Other team members may add publications here. -->
+        <hr>
 
+        <article>
+            <h3>ITU-T Recommendation H.264: Advanced Video Coding for Generic Audiovisual Services</h3>
+            <p><strong>Organization:</strong> International Telecommunication Union (ITU-T) &amp; ISO/IEC MPEG</p>
+            <p><strong>Year:</strong> 2003 (updated editions)</p>
+            <p><strong>Resource Type:</strong> International Technical Standard</p>
+            <p><strong>Link / DOI:</strong> <a href="https://www.itu.int/rec/T-REC-H.264" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-H.264</a></p>
+            <p><strong>Concept Supported:</strong> Macroblock partitioning, I/P/B frame motion compensation, integer DCT, and CABAC entropy coding.</p>
+            <p><strong>Annotation:</strong> Foundational international specification defining the hybrid block-based video coding architecture.</p>
+            <p><strong>Related Section:</strong> <a href="section-3.html">Section 3: Video Compression</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>Overview of the High Efficiency Video Coding (HEVC) Standard</h3>
+            <p><strong>Authors:</strong> Gary J. Sullivan, Jens-Rainer Ohm, Woo-Jin Han, &amp; Thomas Wiegand (IEEE TCSVT)</p>
+            <p><strong>Year:</strong> 2012</p>
+            <p><strong>Resource Type:</strong> Peer-Reviewed Journal Article</p>
+            <p><strong>Link / DOI:</strong> <a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/TCSVT.2012.2221191</a></p>
+            <p><strong>Concept Supported:</strong> Coding Tree Units (CTU) up to 64×64, SAO filtering, and ~50% bitrate savings over H.264/AVC.</p>
+            <p><strong>Annotation:</strong> Authoritative overview written by the standard's architects detailing HEVC's spatial and temporal coding advances.</p>
+            <p><strong>Related Sections:</strong> <a href="section-1.html">Section 1</a> &amp; <a href="section-3.html">Section 3: Video Compression</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>AV1 Bitstream &amp; Decoding Process Specification</h3>
+            <p><strong>Organization:</strong> Alliance for Open Media (AOMedia)</p>
+            <p><strong>Year:</strong> 2018 (continuously maintained)</p>
+            <p><strong>Resource Type:</strong> Open Technical Specification</p>
+            <p><strong>Link / DOI:</strong> <a href="https://aomedia.org/specifications/av1/" target="_blank" rel="noopener noreferrer">https://aomedia.org/specifications/av1/</a></p>
+            <p><strong>Concept Supported:</strong> 128×128 Superblocks, directional intra prediction, and royalty-free modern streaming video compression.</p>
+            <p><strong>Annotation:</strong> Primary technical standard for understanding modern open-source video coding design.</p>
+            <p><strong>Related Sections:</strong> <a href="section-3.html">Section 3</a> &amp; <a href="section-6.html">Section 6: Applications and Emerging Developments</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>An Overview of the New Video Compression Standard: High Efficiency Video Coding (HEVC)</h3>
+            <p><strong>Author:</strong> W.-S. Lin (Yuan Ze University)</p>
+            <p><strong>Year:</strong> 2013</p>
+            <p><strong>Resource Type:</strong> Master's Thesis</p>
+            <p><strong>Link / DOI:</strong> <a href="https://hdl.handle.net/11296/4nu9h4" target="_blank" rel="noopener noreferrer">https://hdl.handle.net/11296/4nu9h4</a></p>
+            <p><strong>Concept Supported:</strong> Structural comparison between H.264/AVC and H.265/HEVC prediction and transform modules.</p>
+            <p><strong>Annotation:</strong> Provides an academic breakdown of HEVC coding tools and computational trade-offs compared with earlier MPEG standards.</p>
+            <p><strong>Related Section:</strong> <a href="section-3.html">Section 3: Video Compression</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>ISO/IEC 11172-3 &amp; ISO/IEC 14496-3: MPEG Audio Standards (MP3 and AAC)</h3>
+            <p><strong>Organization:</strong> ISO/IEC MPEG</p>
+            <p><strong>Year:</strong> 1993 / 1999 (updated editions)</p>
+            <p><strong>Resource Type:</strong> International Technical Standards</p>
+            <p><strong>Link / DOI:</strong> <a href="https://www.iso.org/standard/76383.html" target="_blank" rel="noopener noreferrer">https://www.iso.org/standard/76383.html</a></p>
+            <p><strong>Concept Supported:</strong> Psychoacoustic masking models, Modified Discrete Cosine Transform (MDCT), and Temporal Noise Shaping (TNS).</p>
+            <p><strong>Annotation:</strong> Official international specifications defining perceptual lossy audio compression in MP3 and AAC.</p>
+            <p><strong>Related Section:</strong> <a href="section-4.html">Section 4: Audio Compression</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>RFC 6716: Definition of the Opus Audio Codec</h3>
+            <p><strong>Authors:</strong> Jean-Marc Valin, Koen Vos, &amp; Timothy B. Terriberry (IETF)</p>
+            <p><strong>Year:</strong> 2012</p>
+            <p><strong>Resource Type:</strong> International Technical Standard (Standards Track RFC)</p>
+            <p><strong>Link / DOI:</strong> <a href="https://www.rfc-editor.org/rfc/rfc6716.html" target="_blank" rel="noopener noreferrer">https://www.rfc-editor.org/rfc/rfc6716.html</a></p>
+            <p><strong>Concept Supported:</strong> Hybrid SILK linear prediction and CELT MDCT coding for low-latency interactive audio.</p>
+            <p><strong>Annotation:</strong> Authoritative IETF specification detailing how Opus scales from narrowband speech to fullband stereo music with low delay.</p>
+            <p><strong>Related Sections:</strong> <a href="section-4.html">Section 4</a> &amp; <a href="section-5.html">Section 5: Comparison of Compression Technologies</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>RFC 9639: Free Lossless Audio Codec (FLAC)</h3>
+            <p><strong>Authors:</strong> Martijn Q. C. van Beurden &amp; Andrew Weaver (IETF)</p>
+            <p><strong>Year:</strong> 2024</p>
+            <p><strong>Resource Type:</strong> International Technical Standard (Informational RFC)</p>
+            <p><strong>Link / DOI:</strong> <a href="https://www.rfc-editor.org/rfc/rfc9639.html" target="_blank" rel="noopener noreferrer">https://www.rfc-editor.org/rfc/rfc9639.html</a></p>
+            <p><strong>Concept Supported:</strong> Lossless audio framing, linear predictive coding, and Rice entropy coding.</p>
+            <p><strong>Annotation:</strong> Official IETF specification verifying how FLAC achieves bit-exact PCM audio reconstruction.</p>
+            <p><strong>Related Section:</strong> <a href="section-4.html">Section 4: Audio Compression</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>Coding Efficiency Comparison of AV1/VP9, H.265/MPEG-HEVC, and H.264/MPEG-AVC Encoders</h3>
+            <p><strong>Authors:</strong> Dan Grois, Tung Nguyen, &amp; Detlev Marpe (IEEE Picture Coding Symposium)</p>
+            <p><strong>Year:</strong> 2016</p>
+            <p><strong>Resource Type:</strong> Peer-Reviewed Conference Paper</p>
+            <p><strong>Link / DOI:</strong> <a href="https://doi.org/10.1109/PCS.2016.7906321" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/PCS.2016.7906321</a></p>
+            <p><strong>Concept Supported:</strong> Objective bitrate savings versus encoding computational complexity across H.264, HEVC, and AV1.</p>
+            <p><strong>Annotation:</strong> Provides empirical rate-distortion and encoding-time measurements illustrating the trade-off between compression ratio and CPU cost.</p>
+            <p><strong>Related Section:</strong> <a href="section-5.html">Section 5: Comparison of Compression Technologies</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>RFC 8216: HTTP Live Streaming</h3>
+            <p><strong>Authors:</strong> Roger Pantos and William May (IETF)</p>
+            <p><strong>Year:</strong> 2017</p>
+            <p><strong>Resource Type:</strong> Technical Specification (Informational RFC)</p>
+            <p><strong>Link / DOI:</strong> <a href="https://www.rfc-editor.org/rfc/rfc8216.html" target="_blank" rel="noopener noreferrer">https://www.rfc-editor.org/rfc/rfc8216.html</a></p>
+            <p><strong>Concept Supported:</strong> HTTP Live Streaming (HLS), media segments, playlists, and variant streams.</p>
+            <p><strong>Annotation:</strong> Authoritative technical reference explaining how HLS organizes and delivers adaptive bitrate streams.</p>
+            <p><strong>Related Section:</strong> <a href="section-6.html">Section 6: Applications and Emerging Developments</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>Introduction to Data Compression (5th Edition)</h3>
+            <p><strong>Author:</strong> Khalid Sayood (Morgan Kaufmann / Elsevier)</p>
+            <p><strong>Year:</strong> 2017</p>
+            <p><strong>Resource Type:</strong> Academic Textbook</p>
+            <p><strong>Link / DOI:</strong> <a href="https://doi.org/10.1016/C2015-0-06248-7" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/C2015-0-06248-7</a></p>
+            <p><strong>Concept Supported:</strong> Lossless and lossy compression pipelines, dictionary coding (LZ77/LZW), and rate-distortion theory.</p>
+            <p><strong>Annotation:</strong> Comprehensive reference connecting information theory to practical audio, image, and video compression systems.</p>
+            <p><strong>Related Section:</strong> <a href="section-1.html">Section 1: Compression Fundamentals</a></p>
+        </article>
     </section>
 
     <!-- Category 2 -->
-
     <section>
-
-        <h2>2. 教學與技術文件 | Tutorials and Documentation</h2>
-
-        <article>
-
-            <h3>Setting up adaptive streaming media sources</h3>
-
-            <p><strong>Organization:</strong> MDN Web Docs</p>
-
-            <p><strong>Year:</strong> Not specified in this draft</p>
-
-            <p><strong>Resource Type:</strong> Technical tutorial</p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Setting_up_adaptive_streaming_media_sources"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the article
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                Adaptive Bitrate Streaming (ABR),
-                HLS, and MPEG-DASH.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Introduces adaptive streaming technologies
-                and helps learners understand how multimedia
-                content can be delivered in segments.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-6.html">
-                    Section 6: Applications and Emerging Developments
-                </a>
-            </p>
-
-        </article>
-
-        <hr>
+        <h2>2. Technical Documentation and Developer Guides</h2>
 
         <article>
-
-            <h3>Web video codec guide</h3>
-
-            <p><strong>Organization:</strong> MDN Web Docs</p>
-
-            <p><strong>Year:</strong> Not specified in this draft</p>
-
-            <p><strong>Resource Type:</strong> Technical guide</p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the guide
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                Video codecs, compression technologies,
-                and codec selection.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Helps learners understand different video codecs
-                and the technical considerations involved
-                in selecting a compression technology.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-6.html">
-                    Section 6: Applications and Emerging Developments
-                </a>
-            </p>
-
-        </article>
-
-        <hr>
-
-        <article>
-
-            <h3>WebRTC</h3>
-
-            <p><strong>Organization:</strong> WebRTC Project</p>
-
-            <p><strong>Year:</strong> Not specified in this draft</p>
-
-            <p>
-                <strong>Resource Type:</strong>
-                Technical documentation website
-            </p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://webrtc.org/"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the documentation
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                Real-time multimedia communication
-                and video conferencing.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Introduces technologies that enable
-                real-time audio and video communication
-                between connected devices.
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-6.html">
-                    Section 6: Applications and Emerging Developments
-                </a>
-            </p>
-
-        </article>
-
-        <hr>
-
-        <article>
-
-            <h3>Image file type and format guide</h3>
-
+            <h3>Image File Type and Format Guide</h3>
             <p><strong>Organization:</strong> MDN Web Docs (Mozilla)</p>
-
-            <p><strong>Year:</strong> Continuously updated</p>
-
+            <p><strong>Year:</strong> Continuously Updated</p>
             <p><strong>Resource Type:</strong> Official Technical Documentation</p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the MDN image format guide
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                Practical trade-offs across JPEG, PNG, WebP, and AVIF, browser
-                compatibility, and HTML <code>&lt;picture&gt;</code> fallback delivery.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Reliable web engineering guide connecting image compression theory
-                to real-world format selection and cross-browser deployment.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-2.html">
-                    Section 2: Image Compression
-                </a>
-            </p>
-
+            <p><strong>Link / DOI:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types</a></p>
+            <p><strong>Concept Supported:</strong> Practical trade-offs across JPEG, PNG, WebP, and AVIF, browser compatibility, and HTML <code>&lt;picture&gt;</code> fallback delivery.</p>
+            <p><strong>Annotation:</strong> Web engineering guide connecting image compression theory to real-world format selection and cross-browser deployment.</p>
+            <p><strong>Related Sections:</strong> <a href="section-2.html">Section 2</a> &amp; <a href="section-5.html">Section 5: Comparison of Compression Technologies</a></p>
         </article>
 
-        <!-- Other team members may add documentation here. -->
+        <hr>
 
+        <article>
+            <h3>Web Video Codec Guide</h3>
+            <p><strong>Organization:</strong> MDN Web Docs (Mozilla)</p>
+            <p><strong>Year:</strong> Continuously Updated</p>
+            <p><strong>Resource Type:</strong> Official Technical Reference</p>
+            <p><strong>Link / DOI:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs</a></p>
+            <p><strong>Concept Supported:</strong> Video codec compatibility, hardware acceleration, and container pairing for H.264, HEVC, and AV1.</p>
+            <p><strong>Annotation:</strong> Helps readers distinguish compression codecs from delivery protocols and evaluate browser support.</p>
+            <p><strong>Related Sections:</strong> <a href="section-5.html">Section 5</a> &amp; <a href="section-6.html">Section 6: Applications and Emerging Developments</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>Web Audio Codec Guide</h3>
+            <p><strong>Organization:</strong> MDN Web Docs (Mozilla)</p>
+            <p><strong>Year:</strong> Continuously Updated</p>
+            <p><strong>Resource Type:</strong> Official Technical Reference</p>
+            <p><strong>Link / DOI:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Audio_codecs" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Audio_codecs</a></p>
+            <p><strong>Concept Supported:</strong> Practical comparison of MP3, AAC, Opus, and FLAC across bitrates, latency, and platform support.</p>
+            <p><strong>Annotation:</strong> Clarifies when to choose lossy streaming codecs versus lossless archival formats in multimedia applications.</p>
+            <p><strong>Related Sections:</strong> <a href="section-4.html">Section 4</a> &amp; <a href="section-5.html">Section 5: Comparison of Compression Technologies</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>Setting Up Adaptive Streaming Media Sources</h3>
+            <p><strong>Organization:</strong> MDN Web Docs (Mozilla)</p>
+            <p><strong>Year:</strong> Continuously Maintained</p>
+            <p><strong>Resource Type:</strong> Technical Tutorial</p>
+            <p><strong>Link / DOI:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Setting_up_adaptive_streaming_media_sources" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Setting_up_adaptive_streaming_media_sources</a></p>
+            <p><strong>Concept Supported:</strong> Adaptive Bitrate Streaming (ABR), HLS, and MPEG-DASH media segmentation.</p>
+            <p><strong>Annotation:</strong> Explains how adaptive-streaming-ready media sources are encoded into segments and delivered across fluctuating network conditions.</p>
+            <p><strong>Related Section:</strong> <a href="section-6.html">Section 6: Applications and Emerging Developments</a></p>
+        </article>
+
+        <hr>
+
+        <article>
+            <h3>Getting Started with WebRTC</h3>
+            <p><strong>Organization:</strong> WebRTC Project</p>
+            <p><strong>Year:</strong> Continuously Maintained</p>
+            <p><strong>Resource Type:</strong> Official Technical Documentation</p>
+            <p><strong>Link / DOI:</strong> <a href="https://webrtc.org/getting-started/overview" target="_blank" rel="noopener noreferrer">https://webrtc.org/getting-started/overview</a></p>
+            <p><strong>Concept Supported:</strong> Real-time audio/video communication and low-latency browser multimedia workflows.</p>
+            <p><strong>Annotation:</strong> Connects multimedia compression codecs to latency-sensitive interactive applications such as video conferencing.</p>
+            <p><strong>Related Section:</strong> <a href="section-6.html">Section 6: Applications and Emerging Developments</a></p>
+        </article>
     </section>
 
     <!-- Category 3 -->
-
     <section>
-
-        <h2>3. 工具與案例 | Tools and Case Studies</h2>
-
-        <p>
-            Practical tools, industry case studies,
-            and additional application resources
-            will be added by team members
-            before the final submission.
-        </p>
+        <h2>3. Empirical Studies and Technical Explainers</h2>
 
         <article>
-
-            <h3>WebP Compression Study</h3>
-
+            <h3>WebP Compression Study &amp; Compression Techniques</h3>
             <p><strong>Organization:</strong> Google Developers</p>
-
             <p><strong>Year:</strong> 2010 (updated)</p>
-
-            <p>
-                <strong>Resource Type:</strong>
-                Official Empirical Study and Benchmark Case Study
-            </p>
-
-            <p>
-                <strong>Link:</strong>
-                <a href="https://developers.google.com/speed/webp/docs/webp_study"
-                   target="_blank" rel="noopener noreferrer">
-                    Read the WebP study
-                </a>
-            </p>
-
-            <p>
-                <strong>Concept Supported:</strong>
-                VP8 intra-frame prediction efficiency and large-scale file size
-                comparisons of WebP against JPEG and PNG at matched quality metrics.
-            </p>
-
-            <p>
-                <strong>Annotation:</strong>
-                Provides concrete benchmark data showing that lossy WebP averages
-                25%–34% smaller than JPEG and lossless WebP about 26% smaller than PNG
-                under comparable quality.
-            </p>
-
-            <p>
-                <strong>Related Section:</strong>
-                <a href="section-2.html">
-                    Section 2: Image Compression
-                </a>
-            </p>
-
+            <p><strong>Resource Type:</strong> Official Empirical Study and Benchmark Documentation</p>
+            <p><strong>Link / DOI:</strong> <a href="https://developers.google.com/speed/webp/docs/webp_study" target="_blank" rel="noopener noreferrer">https://developers.google.com/speed/webp/docs/webp_study</a></p>
+            <p><strong>Concept Supported:</strong> VP8 intra-frame prediction efficiency and large-scale file size comparisons of WebP against JPEG and PNG.</p>
+            <p><strong>Annotation:</strong> Provides benchmark data showing that lossy WebP averages 25%–34% smaller than JPEG and lossless WebP about 26% smaller than PNG under comparable quality.</p>
+            <p><strong>Related Sections:</strong> <a href="section-2.html">Section 2</a> &amp; <a href="section-5.html">Section 5: Comparison of Compression Technologies</a></p>
         </article>
 
-        <!-- Team members may add tools and case studies here. -->
+        <hr>
 
+        <article>
+            <h3>What is the AV1 Codec? How Does It Make Files Smaller?</h3>
+            <p><strong>Author:</strong> ClaireC (KOCPC)</p>
+            <p><strong>Year:</strong> 2023</p>
+            <p><strong>Resource Type:</strong> Technical Explainer Article</p>
+            <p><strong>Link / DOI:</strong> <a href="https://www.kocpc.com.tw/archives/499109" target="_blank" rel="noopener noreferrer">https://www.kocpc.com.tw/archives/499109</a></p>
+            <p><strong>Concept Supported:</strong> Practical benefits of AV1 in web streaming, hardware decoding adoption, and file size reduction.</p>
+            <p><strong>Annotation:</strong> Accessible explanation connecting AV1's technical advantages to everyday streaming platforms and modern GPU/mobile hardware support.</p>
+            <p><strong>Related Section:</strong> <a href="section-3.html">Section 3: Video Compression</a></p>
+        </article>
     </section>
 
     <!-- Resource contribution status -->
-
     <section>
-
         <h2>4. Resource Contribution Status</h2>
 
         <table>
-
             <thead>
                 <tr>
-                    <th>Section</th>
-                    <th>Resources</th>
-                    <th>Status</th>
+                    <th>Section &amp; Author</th>
+                    <th>Resources Contributed</th>
+                    <th>Detailed Contributions &amp; Verification Status</th>
                 </tr>
             </thead>
 
             <tbody>
                 <tr>
-                    <td><a href="section-1.html">Section 1</a></td>
-                    <td>Pending</td>
-                    <td>Awaiting contribution</td>
+                    <td><a href="section-1.html">Section 1: Compression Fundamentals</a><br>Ming-Chang Yu</td>
+                    <td>5 Annotated Resources</td>
+                    <td><strong>Verified &amp; Complete:</strong> Contributed foundational information theory papers (Shannon 1948, Huffman 1952), international standard ITU-T T.81 (JPEG), Sullivan et al. (2012) HEVC overview, and Sayood (2017) textbook with full annotations.</td>
                 </tr>
 
                 <tr>
-                    <td><a href="section-2.html">Section 2</a></td>
-                    <td>5</td>
-                    <td>Verified and added</td>
+                    <td><a href="section-2.html">Section 2: Image Compression</a><br>Po-Kai Ma</td>
+                    <td>5 Annotated Resources</td>
+                    <td><strong>Verified &amp; Complete:</strong> Contributed Wallace (1992) IEEE JPEG paper, IETF RFC 2083 (PNG), Google WebP Compression Study, AOMedia AVIF Specification, and MDN Image Format Guide with verified DOIs/URLs.</td>
                 </tr>
 
                 <tr>
-                    <td><a href="section-3.html">Section 3</a></td>
-                    <td>Pending</td>
-                    <td>Awaiting contribution</td>
+                    <td><a href="section-3.html">Section 3: Video Compression</a><br>Ting-Fu Guo</td>
+                    <td>5 Annotated Resources</td>
+                    <td><strong>Verified &amp; Complete:</strong> Contributed ITU-T Recommendation H.264, Sullivan et al. (2012) IEEE HEVC paper, AOMedia AV1 Specification, Lin (2013) HEVC thesis, and KOCPC AV1 technical explainer.</td>
                 </tr>
 
                 <tr>
-                    <td><a href="section-4.html">Section 4</a></td>
-                    <td>Pending</td>
-                    <td>Awaiting contribution</td>
+                    <td><a href="section-4.html">Section 4: Audio Compression</a><br>Ting-Hsuan Chien</td>
+                    <td>5 Annotated Resources</td>
+                    <td><strong>Verified &amp; Complete:</strong> Contributed ISO/IEC 11172-3 (MP3), ISO/IEC 14496-3 (AAC), IETF RFC 6716 (Opus), IETF RFC 9639 (FLAC), and MDN Web Audio Codec Guide with full technical annotations.</td>
                 </tr>
 
                 <tr>
-                    <td><a href="section-5.html">Section 5</a></td>
-                    <td>Pending</td>
-                    <td>Awaiting contribution</td>
+                    <td><a href="section-5.html">Section 5: Comparison of Compression Technologies</a><br>Tzu-Chia Chen</td>
+                    <td>6 Annotated Resources</td>
+                    <td><strong>Verified &amp; Complete:</strong> Contributed Google WebP Compression Techniques, MDN Image/Video/Audio Codec Guides, IETF RFC 6716, and Grois et al. (2016) IEEE PCS encoder complexity benchmark paper.</td>
                 </tr>
 
                 <tr>
-                    <td><a href="section-6.html">Section 6</a></td>
-                    <td>5</td>
-                    <td>Draft added; verification pending</td>
+                    <td><a href="section-6.html">Section 6: Applications and Emerging Developments</a><br>Eason Huang</td>
+                    <td>5 Annotated Resources</td>
+                    <td><strong>Verified &amp; Complete:</strong> Contributed MDN Adaptive Streaming Guide, IETF RFC 8216 (HLS), MDN Video Codec Guide, AOMedia AV1 Specification, and WebRTC Overview, and structured the shared Resource Library.</td>
                 </tr>
             </tbody>
-
         </table>
-
     </section>
 
 </main>
 
 <footer>
-    Multimedia Learning Hub | Group 1 | Resource Library
+    Introduction to Multimedia Communications | Group 1 | Resource Library
 </footer>
 
 </body>
