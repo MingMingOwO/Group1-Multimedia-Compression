@@ -1,0 +1,127 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 600 490"
+     width="600"
+     height="490"
+     role="img"
+     aria-label="Adaptive bitrate streaming workflow">
+
+  <rect width="600" height="490" fill="#f8fafc"/>
+
+  <defs>
+    <marker id="arrow"
+            markerWidth="8"
+            markerHeight="8"
+            refX="7"
+            refY="4"
+            orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z"
+            fill="#475569"/>
+    </marker>
+  </defs>
+
+  <g font-family="Arial, sans-serif"
+     font-size="15"
+     text-anchor="middle"
+     fill="#172b42">
+
+    <!-- Original Video -->
+    <rect x="200" y="15"
+          width="200" height="45"
+          rx="7"
+          fill="#dbeafe"
+          stroke="#2563eb"/>
+    <text x="300" y="43">Original Video</text>
+
+    <!-- Multiple Encodings -->
+    <rect x="200" y="85"
+          width="200" height="45"
+          rx="7"
+          fill="#e2e8f0"
+          stroke="#64748b"/>
+    <text x="300" y="113">Multiple Encodings</text>
+
+    <!-- 360p -->
+    <rect x="20" y="165"
+          width="170" height="60"
+          rx="7"
+          fill="#e2e8f0"
+          stroke="#64748b"/>
+    <text x="105" y="190">360p</text>
+    <text x="105" y="211">Low Bitrate</text>
+
+    <!-- 720p -->
+    <rect x="215" y="165"
+          width="170" height="60"
+          rx="7"
+          fill="#ccfbf1"
+          stroke="#0d9488"/>
+    <text x="300" y="190">720p</text>
+    <text x="300" y="211">Medium Bitrate</text>
+
+    <!-- 1080p -->
+    <rect x="410" y="165"
+          width="170" height="60"
+          rx="7"
+          fill="#dbeafe"
+          stroke="#2563eb"/>
+    <text x="495" y="190">1080p</text>
+    <text x="495" y="211">High Bitrate</text>
+
+    <!-- Streaming Segments -->
+    <rect x="150" y="265"
+          width="300" height="55"
+          rx="7"
+          fill="#e2e8f0"
+          stroke="#64748b"/>
+    <text x="300" y="287">
+      Segments + Playlist / Manifest
+    </text>
+    <text x="300" y="307">
+      HLS / MPEG-DASH
+    </text>
+
+    <!-- ABR Player -->
+    <rect x="120" y="355"
+          width="360" height="60"
+          rx="7"
+          fill="#dbeafe"
+          stroke="#2563eb"/>
+    <text x="300" y="378">
+      Player Selects Representation
+    </text>
+    <text x="300" y="399" font-size="13">
+      Network Conditions + Buffer Status
+    </text>
+
+    <!-- Playback -->
+    <rect x="200" y="445"
+          width="200" height="35"
+          rx="7"
+          fill="#ccfbf1"
+          stroke="#0d9488"/>
+    <text x="300" y="468">
+      Video Playback
+    </text>
+  </g>
+
+  <!-- Connection Arrows -->
+  <g stroke="#475569"
+     stroke-width="2"
+     fill="none"
+     marker-end="url(#arrow)">
+
+    <path d="M300 60 V85"/>
+    <path d="M300 130 V145 H105 V165"/>
+    <path d="M300 130 V165"/>
+    <path d="M300 130 V145 H495 V165"/>
+
+    <path d="M105 225 V245 H300 V265"/>
+    <path d="M300 225 V265"/>
+    <path d="M495 225 V245 H300 V265"/>
+
+    <path d="M300 320 V355"/>
+    <path d="M300 415 V445"/>
+  </g>
+
+</svg>
