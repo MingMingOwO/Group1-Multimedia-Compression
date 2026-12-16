@@ -2,8 +2,6 @@
   <rect x="8" y="8" width="824" height="344" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <rect x="24" y="22" width="792" height="42" rx="8" fill="#1e293b"/>
   <text x="420" y="48" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="bold">Cross-Media Compression Trade-Off Framework</text>
-
-  <!-- Column 1: Image -->
   <rect x="24" y="78" width="252" height="190" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
   <rect x="24" y="78" width="252" height="32" rx="8" fill="#1d4ed8"/>
   <text x="150" y="99" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="bold">Still-Image Formats</text>
@@ -12,8 +10,6 @@
   <text x="38" y="182" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="bold">• WebP: 25–34% smaller than JPEG</text>
   <text x="38" y="208" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="bold">• AVIF: Highest efficiency · High CPU</text>
   <text x="38" y="246" fill="#475569" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Metric: SSIM / PSNR vs. File Size (KB)</text>
-
-  <!-- Column 2: Video -->
   <rect x="294" y="78" width="252" height="190" rx="10" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
   <rect x="294" y="78" width="252" height="32" rx="8" fill="#0f766e"/>
   <text x="420" y="99" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="bold">Video Codecs</text>
@@ -22,8 +18,6 @@
   <text x="308" y="182" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="bold">• AV1: Royalty-free · Heavy SW encode</text>
   <text x="308" y="208" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="bold">• Decode: Fast with GPU acceleration</text>
   <text x="308" y="246" fill="#475569" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Metric: VMAF / Bitrate (Mbps) &amp; Latency</text>
-
-  <!-- Column 3: Audio -->
   <rect x="564" y="78" width="252" height="190" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
   <rect x="564" y="78" width="252" height="32" rx="8" fill="#4338ca"/>
   <text x="690" y="99" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="bold">Audio Codecs</text>
@@ -32,9 +26,7 @@
   <text x="578" y="182" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="bold">• Opus: Low-delay VoIP &amp; WebRTC</text>
   <text x="578" y="208" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="bold">• FLAC: Lossless archival master</text>
   <text x="578" y="246" fill="#475569" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">Metric: Bitrate (kbps) &amp; Algorithmic Delay</text>
-
-  <!-- Bottom 4-Axis Evaluation Bar -->
   <rect x="24" y="282" width="792" height="56" rx="8" fill="#e8f1f8" stroke="#94a3b8" stroke-width="1.2"/>
   <text x="420" y="304" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="bold">Four Core Selection Dimensions Across All Media Types</text>
-  <text x="420" y="325" text-anchor="middle" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">① Storage &amp; Bandwidth Size   |   ② Perceptual vs. Bit-Exact Quality   |   ③ Encode / Decode CPU Cost   |   ④ Device &amp; Browser Support</text>
+  <text x="420" y="325" text-anchor="middle" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">1. Storage &amp; Bandwidth Size   |   2. Perceptual vs. Bit-Exact Quality   |   3. Encode / Decode CPU Cost   |   4. Device &amp; Browser Support</text>
 </svg>
