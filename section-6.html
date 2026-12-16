@@ -1,594 +1,875 @@
 
 <!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Section 6 | Applications and Emerging Developments</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Section 6 | Applications and Emerging Developments | Final Report</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Section 6 styles; shared styles remain in style.css */
+    main {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 24px 18px 60px;
+    }
+
+    main section {
+      scroll-margin-top: 18px;
+    }
+
+    main section h2 {
+      margin-top: 28px;
+    }
+
+    .figure {
+      margin: 18px 0;
+      text-align: center;
+    }
+
+    .figure svg {
+      display: block;
+      margin: 0 auto;
+    }
+
+    .figure figcaption {
+      font-size: 0.91rem;
+      color: #526174;
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+
+    .source-note {
+      font-size: 0.92rem;
+      color: #475569;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    .table-scroll table {
+      min-width: 590px;
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .table-scroll th,
+    .table-scroll td {
+      padding: 11px 12px;
+      border: 1px solid #d6e0e8;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    .table-scroll th {
+      background: #e8f1f8;
+    }
+
+    .resource-list li {
+      margin-bottom: 18px;
+      line-height: 1.65;
+    }
+
+    @media (max-width: 620px) {
+      .table-scroll table {
+        font-size: 0.88rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <header>
-        <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
-        <h1>Section 6: Applications and Emerging Developments</h1>
-
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="requirements.html">Requirements</a>
-            <a href="github-guide.html">GitHub Guide</a>
-            <a href="resources.html">Resources</a>
-            <a href="contributions.html">Contributions</a>
-        </nav>
-    </header>
-
-    <main>
-
-        <section class="notice">
-            Preliminary draft for teaching assistant review.
-            Technical details, illustrations, and references
-            will be refined before the final submission.
-        </section>
-
-        <!-- 1. Title and Ownership -->
-
-        <section>
-            <h2>1. Title and Ownership</h2>
-
-            <p><strong>Topic:</strong> Multimedia Compression</p>
-
-            <p><strong>Section:</strong>
-                Applications and Emerging Developments
-            </p>
-
-            <p><strong>Student Name:</strong> Eason Huang</p>
-
-            <p><strong>Student ID:</strong> 1140466</p>
-        </section>
-
-        <!-- 2. Original Explanation -->
-
-        <section>
-            <h2>2. Core Concepts</h2>
-
-            <p>
-                Multimedia compression reduces the amount of
-                data required to store and transmit images,
-                audio, and video. It is particularly important
-                when network bandwidth and storage capacity
-                are limited.
-            </p>
-
-            <p>
-                Adaptive Bitrate Streaming (ABR) allows a
-                video player to select different video
-                representations according to network conditions
-                and buffer status. When available throughput
-                decreases, the player can select a lower-bitrate
-                representation to reduce playback interruptions.
-                <a href="#ref1">[1]</a>
-                <a href="#ref2">[2]</a>
-            </p>
-
-            <p>
-                The main trade-off is between media quality,
-                transmission efficiency, and playback stability.
-            </p>
-        </section>
-
-        <!-- 3. Illustration -->
-
-        <section>
-            <h2>3. Technical Illustration</h2>
-
-            <figure style="margin: 20px 0;">
-
-                <svg viewBox="0 0 600 490"
-                     xmlns="http://www.w3.org/2000/svg"
-                     role="img"
-                     aria-label="Adaptive bitrate streaming workflow"
-                     style="width:100%; max-width:650px; height:auto;
-                     background:#f8fafc; border-radius:8px;">
-
-                    <defs>
-                        <marker id="arrow"
-                                markerWidth="8"
-                                markerHeight="8"
-                                refX="7"
-                                refY="4"
-                                orient="auto">
-                            <path d="M0,0 L8,4 L0,8 Z"
-                                  fill="#475569"/>
-                        </marker>
-                    </defs>
-
-                    <g font-family="Arial, sans-serif"
-                       font-size="15"
-                       text-anchor="middle"
-                       fill="#172b42">
-
-                        <rect x="200" y="15"
-                              width="200" height="45"
-                              rx="7" fill="#dbeafe"
-                              stroke="#2563eb"/>
-
-                        <text x="300" y="43">
-                            Original Video
-                        </text>
-
-                        <rect x="200" y="85"
-                              width="200" height="45"
-                              rx="7" fill="#e2e8f0"
-                              stroke="#64748b"/>
-
-                        <text x="300" y="113">
-                            Video Encoding
-                        </text>
-
-                        <rect x="20" y="165"
-                              width="170" height="60"
-                              rx="7" fill="#e2e8f0"
-                              stroke="#64748b"/>
-
-                        <text x="105" y="190">360p</text>
-                        <text x="105" y="211">Low Bitrate</text>
-
-                        <rect x="215" y="165"
-                              width="170" height="60"
-                              rx="7" fill="#ccfbf1"
-                              stroke="#0d9488"/>
-
-                        <text x="300" y="190">720p</text>
-                        <text x="300" y="211">Medium Bitrate</text>
-
-                        <rect x="410" y="165"
-                              width="170" height="60"
-                              rx="7" fill="#dbeafe"
-                              stroke="#2563eb"/>
-
-                        <text x="495" y="190">1080p</text>
-                        <text x="495" y="211">High Bitrate</text>
-
-                        <rect x="150" y="265"
-                              width="300" height="55"
-                              rx="7" fill="#e2e8f0"
-                              stroke="#64748b"/>
-
-                        <text x="300" y="287">
-                            Segmented Video Representations
-                        </text>
-
-                        <text x="300" y="307">
-                            HLS / MPEG-DASH
-                        </text>
-
-                        <rect x="120" y="355"
-                              width="360" height="60"
-                              rx="7" fill="#dbeafe"
-                              stroke="#2563eb"/>
-
-                        <text x="300" y="378">
-                            Adaptive Selection by Player
-                        </text>
-
-                        <text x="300" y="399"
-                              font-size="13">
-                            Network Conditions + Buffer Status
-                        </text>
-
-                        <rect x="200" y="445"
-                              width="200" height="35"
-                              rx="7" fill="#ccfbf1"
-                              stroke="#0d9488"/>
-
-                        <text x="300" y="468">
-                            Video Playback
-                        </text>
-
-                    </g>
-
-                    <g stroke="#475569"
-                       stroke-width="2"
-                       fill="none"
-                       marker-end="url(#arrow)">
-
-                        <path d="M300 60 V85"/>
-                        <path d="M300 130 V145 H105 V165"/>
-                        <path d="M300 130 V165"/>
-                        <path d="M300 130 V145 H495 V165"/>
-
-                        <path d="M105 225 V245 H300 V265"/>
-                        <path d="M300 225 V265"/>
-                        <path d="M495 225 V245 H300 V265"/>
-
-                        <path d="M300 320 V355"/>
-                        <path d="M300 415 V445"/>
-
-                    </g>
-
-                </svg>
-
-                <figcaption>
-                    Figure 1. Simplified workflow of adaptive
-                    bitrate streaming. Resolution levels are
-                    illustrative examples.
-                </figcaption>
-
-            </figure>
-
-            <p>
-                <strong>Illustration credit:</strong>
-                AI-assisted conceptual draft based on MDN
-                Web Docs and RFC 8216. The student-created
-                final illustration will replace this draft.
-                <a href="#ref1">[1]</a>
-                <a href="#ref2">[2]</a>
-            </p>
-        </section>
-
-        <!-- 4. Structured Synthesis -->
-
-        <section>
-            <h2>4. Technical Comparison</h2>
-
-            <p>
-                Comparison between single-bitrate streaming
-                and adaptive bitrate streaming.
-            </p>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Feature</th>
-                        <th>Single-bitrate Streaming</th>
-                        <th>Adaptive Bitrate Streaming</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>Bitrate Selection</td>
-                        <td>Fixed representation</td>
-                        <td>Dynamic selection</td>
-                    </tr>
-
-                    <tr>
-                        <td>Network Adaptability</td>
-                        <td>Limited</td>
-                        <td>Adjusts to network conditions</td>
-                    </tr>
-
-                    <tr>
-                        <td>Video Quality</td>
-                        <td>No representation switching</td>
-                        <td>May change during playback</td>
-                    </tr>
-
-                    <tr>
-                        <td>Buffering Risk</td>
-                        <td>Higher under insufficient throughput</td>
-                        <td>Can be reduced through adaptation</td>
-                    </tr>
-
-                    <tr>
-                        <td>Implementation</td>
-                        <td>Relatively simple</td>
-                        <td>More complex</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <p>
-                <strong>Sources:</strong>
-                Preliminary synthesis based on MDN Web Docs
-                and RFC 8216.
-                <a href="#ref1">[1]</a>
-                <a href="#ref2">[2]</a>
-            </p>
-        </section>
-
-        <!-- 5. Applications and Emerging Developments -->
-
-        <section>
-            <h2>5. Real-world Applications</h2>
-
-            <h3>5.1 Online Video Streaming</h3>
-
-            <p>
-                Online video streaming uses compression and
-                adaptive delivery to support different network
-                conditions. HLS is one example of a technology
-                that delivers segmented media with multiple
-                quality representations.
-                <a href="#ref1">[1]</a>
-                <a href="#ref2">[2]</a>
-            </p>
-
-            <h3>5.2 Video Conferencing</h3>
-
-            <p>
-                Video conferencing uses audio and video
-                compression to reduce bandwidth requirements.
-                WebRTC supports real-time multimedia
-                communication between connected devices.
-                <a href="#ref5">[5]</a>
-            </p>
-
-            <h3>5.3 Emerging Developments: AV1</h3>
-
-            <p>
-                AV1 is a modern video codec designed for
-                efficient video compression. Its potential
-                benefits must be considered alongside encoding
-                complexity and device compatibility.
-                <a href="#ref3">[3]</a>
-                <a href="#ref4">[4]</a>
-            </p>
-        </section>
-
-        <!-- 6. Annotated Resources -->
-
-        <section>
-            <h2>6. Annotated Resources</h2>
-
-            <ol>
-
-                <li id="ref1">
-
-                    <h3>
-                        Setting up adaptive streaming media sources
-                    </h3>
-
-                    <p><strong>Organization:</strong>
-                        MDN Web Docs</p>
-
-                    <p><strong>Resource Type:</strong>
-                        Technical tutorial</p>
-
-                    <p><strong>Year:</strong>
-                        Not specified in this draft</p>
-
-                    <p><strong>Link:</strong>
-                        <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Setting_up_adaptive_streaming_media_sources">
-                            Read the article
-                        </a>
-                    </p>
-
-                    <p><strong>Concept Supported:</strong>
-                        ABR, HLS, and MPEG-DASH.</p>
-
-                    <p><strong>Annotation:</strong>
-                        Introduces adaptive streaming technologies
-                        and helps readers understand segmented
-                        media delivery.</p>
-
-                </li>
-
-                <li id="ref2">
-
-                    <h3>HTTP Live Streaming (RFC 8216)</h3>
-
-                    <p><strong>Authors:</strong>
-                        Roger Pantos and William May</p>
-
-                    <p><strong>Resource Type:</strong>
-                        Technical specification, Informational RFC</p>
-
-                    <p><strong>Year:</strong> 2017</p>
-
-                    <p><strong>Link:</strong>
-                        <a href="https://www.rfc-editor.org/info/rfc8216/">
-                            Read the technical specification
-                        </a>
-                    </p>
-
-                    <p><strong>Concept Supported:</strong>
-                        HLS, media segments, playlists,
-                        and variant streams.</p>
-
-                    <p><strong>Annotation:</strong>
-                        Provides an authoritative technical
-                        reference for understanding how HLS
-                        organizes and delivers media streams.</p>
-
-                </li>
-
-                <li id="ref3">
-
-                    <h3>Web video codec guide</h3>
-
-                    <p><strong>Organization:</strong>
-                        MDN Web Docs</p>
-
-                    <p><strong>Resource Type:</strong>
-                        Technical guide</p>
-
-                    <p><strong>Year:</strong>
-                        Not specified in this draft</p>
-
-                    <p><strong>Link:</strong>
-                        <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs">
-                            Read the guide
-                        </a>
-                    </p>
-
-                    <p><strong>Concept Supported:</strong>
-                        Video compression and codec comparison.</p>
-
-                    <p><strong>Annotation:</strong>
-                        Helps learners compare video codecs
-                        and understand quality, compression,
-                        and compatibility considerations.</p>
-
-                </li>
-
-                <li id="ref4">
-
-                    <h3>AV1 Video Codec</h3>
-
-                    <p><strong>Organization:</strong>
-                        Alliance for Open Media</p>
-
-                    <p><strong>Resource Type:</strong>
-                        Official technical specification resource</p>
-
-                    <p><strong>Year:</strong>
-                        Not specified in this draft</p>
-
-                    <p><strong>Link:</strong>
-                        <a href="https://aomedia.org/specifications/av1/">
-                            Read the specification resources
-                        </a>
-                    </p>
-
-                    <p><strong>Concept Supported:</strong>
-                        Emerging video compression technologies.</p>
-
-                    <p><strong>Annotation:</strong>
-                        Provides technical resources for
-                        understanding AV1 and modern video
-                        compression development.</p>
-
-                </li>
-
-                <li id="ref5">
-
-                    <h3>WebRTC</h3>
-
-                    <p><strong>Organization:</strong>
-                        WebRTC Project</p>
-
-                    <p><strong>Resource Type:</strong>
-                        Technical documentation website</p>
-
-                    <p><strong>Year:</strong>
-                        Not specified in this draft</p>
-
-                    <p><strong>Link:</strong>
-                        <a href="https://webrtc.org/">
-                            Read the documentation
-                        </a>
-                    </p>
-
-                    <p><strong>Concept Supported:</strong>
-                        Real-time multimedia communication.</p>
-
-                    <p><strong>Annotation:</strong>
-                        Introduces technologies that enable
-                        real-time audio and video communication
-                        over networks.</p>
-
-                </li>
-
-            </ol>
-        </section>
-
-        <!-- 7. Connections -->
-
-        <section>
-            <h2>7. Connections to Other Sections</h2>
-
-            <ul>
-
-                <li>
-                    <a href="section-3.html">
-                        Section 3: Video Compression
-                    </a>
-
-                    <p>
-                        Video compression enables representations
-                        with different bitrates and quality levels,
-                        providing a foundation for adaptive streaming.
-                    </p>
-                </li>
-
-                <li>
-                    <a href="section-5.html">
-                        Section 5: Comparison of Compression Technologies
-                    </a>
-
-                    <p>
-                        Codec comparisons help developers evaluate
-                        compression efficiency, computational
-                        complexity, and device compatibility.
-                    </p>
-                </li>
-
-            </ul>
-        </section>
-
-        <!-- 8. Learning Reflection -->
-
-        <section>
-            <h2>8. Learning Reflection</h2>
-
-            <p><em>
-                Preliminary reflection draft for student revision.
-            </em></p>
-
-            <p>
-                Through this project, I learned that multimedia
-                compression is not only about reducing file size
-                but also about improving communication efficiency
-                and user experience. Adaptive bitrate streaming
-                demonstrates how video quality can be adjusted
-                according to network conditions.
-            </p>
-
-            <p>
-                One common misconception is that higher video
-                quality always provides a better viewing experience.
-                In reality, selecting a bitrate that exceeds
-                available network throughput may cause playback
-                interruptions.
-            </p>
-
-            <p>
-                RFC 8216 describes variant streams with different
-                bandwidth requirements.
-                <a href="#ref2">[2]</a>
-                This technical claim will be checked against the
-                original specification.
-            </p>
-
-            <p>
-                This project also highlights the importance of
-                balancing compression efficiency, computational
-                complexity, and network limitations. I would like
-                to explore how emerging codecs and hardware
-                acceleration can improve multimedia communication.
-            </p>
-        </section>
-
-        <!-- 9. AI and Source Use -->
-
-        <section>
-            <h2>9. AI and Source Use</h2>
-
-            <p>
-                ChatGPT was used to assist with content organization,
-                preliminary technical explanations, diagram planning,
-                English writing, and HTML formatting.
-            </p>
-
-            <p>
-                Technical references include MDN Web Docs,
-                RFC 8216, Alliance for Open Media, and WebRTC.
-                Source details and technical claims will be
-                checked against the original documentation
-                before final submission.
-            </p>
-        </section>
-
-    </main>
-
-    <footer>
-        Multimedia Learning Hub | Group 1 |
-        Section 6 | Eason Huang
-    </footer>
+  <header>
+    <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
+
+    <h1>Section 6: Applications and Emerging Developments</h1>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="requirements.html">Requirements</a>
+      <a href="github-guide.html">GitHub Guide</a>
+      <a href="resources.html">Resources</a>
+      <a href="contributions.html">Contributions</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. TITLE AND OWNERSHIP -->
+
+    <section id="ownership">
+      <h2>1. Title and Ownership</h2>
+
+      <p>
+        <strong>Project Topic:</strong> Multimedia Compression
+      </p>
+
+      <p>
+        <strong>Section:</strong>
+        Applications and Emerging Developments
+      </p>
+
+      <p>
+        <strong>Author:</strong>
+        Eason Huang (黃柏諺)
+      </p>
+
+      <p>
+        <strong>Student ID:</strong>
+        1140466
+      </p>
+    </section>
+
+
+    <!-- 2. CORE CONCEPTS -->
+
+    <section id="concepts">
+      <h2>2. Core Concepts</h2>
+
+      <p>
+        Compression helps deliver video over limited bandwidth.
+        However, a single fixed-quality stream cannot respond
+        well when a viewer's connection changes.
+        <strong>Adaptive Bitrate Streaming (ABR)</strong>
+        addresses this by providing several encoded representations
+        of the same video, often at different resolutions and bitrates.
+      </p>
+
+      <p>
+        The player estimates available throughput and considers
+        its playback buffer before selecting the next media segments.
+        If conditions worsen, it can switch to a lower-bitrate
+        representation to reduce stalls. If they improve,
+        it may switch upward.
+        <a href="#ref1">[1]</a>
+        <a href="#ref2">[2]</a>
+      </p>
+
+      <p>
+        <strong>Codec versus Delivery Protocol:</strong>
+        H.264, HEVC, and AV1 are codecs that compress video.
+        HLS and MPEG-DASH are delivery approaches that organize
+        encoded media into segments and playlists or manifests.
+        ABR is the player's selection strategy,
+        not a codec itself.
+        <a href="#ref1">[1]</a>
+        <a href="#ref3">[3]</a>
+        <a href="#ref4">[4]</a>
+      </p>
+    </section>
+
+
+    <!-- 3. TECHNICAL ILLUSTRATION -->
+
+    <section id="illustration">
+      <h2>3. Technical Illustration</h2>
+
+      <figure class="figure" id="abr-figure">
+
+        <svg
+          viewBox="0 0 600 490"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-label="Adaptive bitrate streaming workflow"
+          style="
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            background: #f8fafc;
+            border: 1px solid #dbe4ef;
+            border-radius: 12px;
+          "
+        >
+
+          <defs>
+            <marker
+              id="arrow"
+              markerWidth="8"
+              markerHeight="8"
+              refX="7"
+              refY="4"
+              orient="auto"
+            >
+              <path
+                d="M0,0 L8,4 L0,8 Z"
+                fill="#475569"
+              />
+            </marker>
+          </defs>
+
+          <g
+            font-family="Arial, sans-serif"
+            font-size="15"
+            text-anchor="middle"
+            fill="#172b42"
+          >
+
+            <!-- Original video -->
+
+            <rect
+              x="200" y="15"
+              width="200" height="45"
+              rx="7"
+              fill="#dbeafe"
+              stroke="#2563eb"
+            />
+
+            <text x="300" y="43">
+              Original Video
+            </text>
+
+            <!-- Encoding -->
+
+            <rect
+              x="200" y="85"
+              width="200" height="45"
+              rx="7"
+              fill="#e2e8f0"
+              stroke="#64748b"
+            />
+
+            <text x="300" y="113">
+              Multiple Encodings
+            </text>
+
+            <!-- Low bitrate -->
+
+            <rect
+              x="20" y="165"
+              width="170" height="60"
+              rx="7"
+              fill="#e2e8f0"
+              stroke="#64748b"
+            />
+
+            <text x="105" y="190">360p</text>
+            <text x="105" y="211">Low Bitrate</text>
+
+            <!-- Medium bitrate -->
+
+            <rect
+              x="215" y="165"
+              width="170" height="60"
+              rx="7"
+              fill="#ccfbf1"
+              stroke="#0d9488"
+            />
+
+            <text x="300" y="190">720p</text>
+            <text x="300" y="211">Medium Bitrate</text>
+
+            <!-- High bitrate -->
+
+            <rect
+              x="410" y="165"
+              width="170" height="60"
+              rx="7"
+              fill="#dbeafe"
+              stroke="#2563eb"
+            />
+
+            <text x="495" y="190">1080p</text>
+            <text x="495" y="211">High Bitrate</text>
+
+            <!-- Streaming segments -->
+
+            <rect
+              x="150" y="265"
+              width="300" height="55"
+              rx="7"
+              fill="#e2e8f0"
+              stroke="#64748b"
+            />
+
+            <text x="300" y="287">
+              Segments + Playlist / Manifest
+            </text>
+
+            <text x="300" y="307">
+              HLS / MPEG-DASH
+            </text>
+
+            <!-- ABR player -->
+
+            <rect
+              x="120" y="355"
+              width="360" height="60"
+              rx="7"
+              fill="#dbeafe"
+              stroke="#2563eb"
+            />
+
+            <text x="300" y="378">
+              Player Selects Representation
+            </text>
+
+            <text x="300" y="399" font-size="13">
+              Network Conditions + Buffer Status
+            </text>
+
+            <!-- Playback -->
+
+            <rect
+              x="200" y="445"
+              width="200" height="35"
+              rx="7"
+              fill="#ccfbf1"
+              stroke="#0d9488"
+            />
+
+            <text x="300" y="468">
+              Video Playback
+            </text>
+          </g>
+
+          <!-- Connecting arrows -->
+
+          <g
+            stroke="#475569"
+            stroke-width="2"
+            fill="none"
+            marker-end="url(#arrow)"
+          >
+            <path d="M300 60 V85" />
+            <path d="M300 130 V145 H105 V165" />
+            <path d="M300 130 V165" />
+            <path d="M300 130 V145 H495 V165" />
+
+            <path d="M105 225 V245 H300 V265" />
+            <path d="M300 225 V265" />
+            <path d="M495 225 V245 H300 V265" />
+
+            <path d="M300 320 V355" />
+            <path d="M300 415 V445" />
+          </g>
+
+        </svg>
+
+        <figcaption>
+          Figure 1. Simplified ABR workflow:
+          the same video is encoded at several quality levels,
+          divided into segments, and selected by the player
+          according to network and buffer conditions.
+        </figcaption>
+
+      </figure>
+
+      <p class="source-note">
+        <strong>Illustration Credit:</strong>
+        This concept diagram was adapted and refined with AI
+        assistance for this project, using the ABR workflow
+        documented by MDN and the HLS variant-stream model
+        in RFC 8216. The resolution levels are illustrative
+        examples, not prescribed thresholds.
+        <a href="#ref1">[1]</a>
+        <a href="#ref2">[2]</a>
+      </p>
+    </section>
+
+
+    <!-- 4. STRUCTURED COMPARISON -->
+
+    <section id="comparison">
+      <h2>4. Structured Comparison</h2>
+
+      <p>
+        The following table compares single-bitrate delivery
+        with adaptive bitrate streaming.
+      </p>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Single-bitrate Delivery</th>
+              <th>Adaptive Bitrate Streaming</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Available Quality</td>
+              <td>One fixed representation</td>
+              <td>
+                Multiple bitrate and resolution representations
+              </td>
+            </tr>
+
+            <tr>
+              <td>Response to Changing Throughput</td>
+              <td>
+                Cannot change representation during playback
+              </td>
+              <td>
+                Player can select lower or higher bitrate segments
+              </td>
+            </tr>
+
+            <tr>
+              <td>Playback Risk</td>
+              <td>
+                May stall when the fixed bitrate exceeds
+                sustainable throughput
+              </td>
+              <td>
+                Can reduce stalls, although it cannot eliminate them
+              </td>
+            </tr>
+
+            <tr>
+              <td>Implementation</td>
+              <td>
+                Simpler packaging and playback choices
+              </td>
+              <td>
+                Additional encoding, storage, playlists,
+                and adaptation logic
+              </td>
+            </tr>
+
+            <tr>
+              <td>Main Trade-off</td>
+              <td>
+                Stable quality setting; less flexibility
+              </td>
+              <td>
+                Better adaptability; quality may vary during playback
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="source-note">
+        <strong>Table Sources:</strong>
+        This qualitative comparison is based on adaptive
+        streaming workflows described by MDN and the variant
+        stream mechanism in RFC 8216.
+        It represents design trade-offs rather than
+        experimentally measured performance.
+        <a href="#ref1">[1]</a>
+        <a href="#ref2">[2]</a>
+      </p>
+    </section>
+
+
+    <!-- 5. REAL-WORLD APPLICATIONS -->
+
+    <section id="applications">
+      <h2>5. Real-world Applications and Emerging Developments</h2>
+
+      <h3>5.1 On-demand and Live Video Delivery</h3>
+
+      <p>
+        HLS and MPEG-DASH can deliver segmented streams
+        at several quality levels.
+
+        For example, a viewer may start on a lower bitrate
+        while the playback buffer fills and move to higher
+        quality when network conditions allow.
+
+        The objective is continuous playback,
+        not always the highest resolution.
+        <a href="#ref1">[1]</a>
+        <a href="#ref2">[2]</a>
+      </p>
+
+      <h3>5.2 Real-time Video Conferencing</h3>
+
+      <p>
+        Video meetings require efficient compression
+        and low latency.
+
+        WebRTC enables real-time audio and video communication
+        in browsers and native applications.
+
+        Unlike conventional segmented on-demand streaming,
+        interactive calls place a stronger emphasis on
+        timely delivery and responsiveness.
+        <a href="#ref5">[5]</a>
+      </p>
+
+      <h3>5.3 Emerging Video Codecs: AV1</h3>
+
+      <p>
+        AV1 is an open video codec developed by
+        the Alliance for Open Media for efficient compression.
+
+        It can help reduce delivered bitrate for a target
+        quality, but encoding complexity and decoder
+        compatibility still matter.
+
+        AV1 is a compression technology.
+        Using it does not automatically provide ABR
+        without an appropriate delivery system.
+        <a href="#ref3">[3]</a>
+        <a href="#ref4">[4]</a>
+      </p>
+    </section>
+
+
+    <!-- 6. ANNOTATED RESOURCES -->
+
+    <section id="references">
+      <h2>6. Five Annotated Resources</h2>
+
+      <ol class="resource-list">
+
+        <li id="ref1">
+          <strong>
+            Setting up adaptive streaming media sources
+          </strong>
+
+          <p>
+            <strong>Author / Organization:</strong>
+            MDN Web Docs (Mozilla)
+          </p>
+
+          <p>
+            <strong>Resource Type:</strong>
+            Technical tutorial
+          </p>
+
+          <p>
+            <strong>Year:</strong>
+            Continuously maintained; publication year not specified
+          </p>
+
+          <p>
+            <strong>Link:</strong>
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Setting_up_adaptive_streaming_media_sources"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the guide
+            </a>
+          </p>
+
+          <p>
+            <strong>Concept Supported:</strong>
+            HLS, MPEG-DASH, media segmentation,
+            and adaptive media delivery.
+          </p>
+
+          <p>
+            <strong>Annotation:</strong>
+            Explains how an adaptive-streaming-ready
+            media source can be prepared and delivered.
+          </p>
+        </li>
+
+
+        <li id="ref2">
+          <strong>
+            RFC 8216: HTTP Live Streaming
+          </strong>
+
+          <p>
+            <strong>Authors:</strong>
+            Roger Pantos and William May
+          </p>
+
+          <p>
+            <strong>Organization:</strong>
+            IETF RFC Editor
+          </p>
+
+          <p>
+            <strong>Resource Type:</strong>
+            Informational technical specification
+          </p>
+
+          <p>
+            <strong>Year:</strong>
+            2017
+          </p>
+
+          <p>
+            <strong>Link:</strong>
+            <a
+              href="https://www.rfc-editor.org/rfc/rfc8216.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read RFC 8216
+            </a>
+          </p>
+
+          <p>
+            <strong>Concept Supported:</strong>
+            HLS playlists, segments, and variant streams
+            with different bandwidth requirements.
+          </p>
+
+          <p>
+            <strong>Annotation:</strong>
+            Provides an authoritative technical reference
+            for understanding how HLS organizes and
+            delivers alternative media streams.
+          </p>
+        </li>
+
+
+        <li id="ref3">
+          <strong>
+            Web video codec guide
+          </strong>
+
+          <p>
+            <strong>Author / Organization:</strong>
+            MDN Web Docs (Mozilla)
+          </p>
+
+          <p>
+            <strong>Resource Type:</strong>
+            Technical reference
+          </p>
+
+          <p>
+            <strong>Year:</strong>
+            Continuously maintained; publication year not specified
+          </p>
+
+          <p>
+            <strong>Link:</strong>
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the codec guide
+            </a>
+          </p>
+
+          <p>
+            <strong>Concept Supported:</strong>
+            Video compression, codec selection,
+            and compatibility considerations.
+          </p>
+
+          <p>
+            <strong>Annotation:</strong>
+            Helps readers distinguish compression
+            technologies from streaming delivery methods.
+          </p>
+        </li>
+
+
+        <li id="ref4">
+          <strong>
+            AV1 Video Codec
+          </strong>
+
+          <p>
+            <strong>Organization:</strong>
+            Alliance for Open Media (AOMedia)
+          </p>
+
+          <p>
+            <strong>Resource Type:</strong>
+            Official technical specification resources
+          </p>
+
+          <p>
+            <strong>Year:</strong>
+            AV1 first released in 2018
+          </p>
+
+          <p>
+            <strong>Link:</strong>
+            <a
+              href="https://aomedia.org/specifications/av1/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View AV1 resources
+            </a>
+          </p>
+
+          <p>
+            <strong>Concept Supported:</strong>
+            AV1 codec design and efficient video compression.
+          </p>
+
+          <p>
+            <strong>Annotation:</strong>
+            Provides a standards-organization source
+            for understanding modern video compression
+            and its technical development.
+          </p>
+        </li>
+
+
+        <li id="ref5">
+          <strong>
+            Getting started with WebRTC
+          </strong>
+
+          <p>
+            <strong>Organization:</strong>
+            WebRTC Project
+          </p>
+
+          <p>
+            <strong>Resource Type:</strong>
+            Official technical documentation
+          </p>
+
+          <p>
+            <strong>Year:</strong>
+            Continuously maintained; publication year not specified
+          </p>
+
+          <p>
+            <strong>Link:</strong>
+            <a
+              href="https://webrtc.org/getting-started/overview"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the overview
+            </a>
+          </p>
+
+          <p>
+            <strong>Concept Supported:</strong>
+            Real-time audio/video communication
+            and browser multimedia workflows.
+          </p>
+
+          <p>
+            <strong>Annotation:</strong>
+            Connects multimedia compression technologies
+            to latency-sensitive interactive applications,
+            including video conferencing.
+          </p>
+        </li>
+
+      </ol>
+    </section>
+
+
+    <!-- 7. CONNECTIONS -->
+
+    <section id="connections">
+      <h2>7. Connections to Other Sections</h2>
+
+      <ul>
+
+        <li>
+          <a href="section-3.html">
+            <strong>
+              Section 3: Video Compression
+            </strong>
+          </a>
+
+          <p>
+            Codecs such as H.264 and AV1 create
+            the compressed video representations
+            that ABR delivery can select from.
+
+            Compression efficiency therefore affects
+            the required transmission bitrate.
+          </p>
+        </li>
+
+        <li>
+          <a href="section-5.html">
+            <strong>
+              Section 5: Comparison of Compression Technologies
+            </strong>
+          </a>
+
+          <p>
+            Comparisons of compression efficiency,
+            computational cost, and device compatibility
+            help explain why a service may provide different
+            codecs or bitrate representations.
+          </p>
+        </li>
+
+      </ul>
+    </section>
+
+
+    <!-- 8. LEARNING REFLECTION -->
+
+    <section id="reflection">
+      <h2>8. Learning Reflection</h2>
+
+      <p>
+        Before studying adaptive streaming, I mainly associated
+        compression with making files smaller. This project
+        helped me understand that the viewer's experience
+        also depends on how compressed media is delivered.
+
+        A high-resolution video is not necessarily the best
+        choice if the connection cannot sustain its bitrate.
+        In that case, temporarily selecting a lower-quality
+        segment may produce smoother playback.
+      </p>
+
+      <p>
+        I also learned to distinguish a codec, such as AV1,
+        from a streaming protocol, such as HLS.
+
+        The codec reduces the data required to represent video,
+        while the delivery system organizes the encoded data
+        for transmission.
+
+        RFC 8216 supports this distinction by describing
+        HLS playlists and variant streams with different
+        bandwidth requirements.
+        <a href="#ref2">[2]</a>
+
+        A limitation of ABR is that quality switches may
+        be noticeable, and severe network problems can
+        still cause buffering.
+
+        This trade-off makes multimedia communication
+        an engineering problem rather than simply
+        a file-compression problem.
+      </p>
+    </section>
+
+
+    <!-- 9. AI AND SOURCE USE -->
+
+    <section id="ai-use">
+      <h2>9. AI and Source Use</h2>
+
+      <p>
+        ChatGPT assisted with content organization,
+        English editing, HTML formatting,
+        and refinement of the ABR concept diagram.
+
+        Technical statements and key terminology
+        were cross-checked against the linked MDN,
+        RFC 8216, AOMedia, and WebRTC resources.
+
+        The illustration is disclosed as AI-assisted
+        rather than represented as independently hand-drawn.
+
+        The author remains responsible for reviewing
+        the diagram and explaining the technical content.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    Multimedia Learning Hub |
+    Group 1 |
+    Section 6 |
+    Eason Huang (1140466)
+  </footer>
 
 </body>
-
 </html>
