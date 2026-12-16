@@ -3,22 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Chapter 1 | Compression Fundamentals | Study Report</title>
+  <title>Section 1 | Compression Fundamentals | Multimedia Learning Hub</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
-    <h1>Chapter 1 | Compression Fundamentals</h1>
+    <h1>Section 1 | Compression Fundamentals</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="requirements.html">Requirements</a>
+      <a href="github-guide.html">GitHub Guide</a>
+      <a href="resources.html">Resources</a>
+      <a href="contributions.html">Contributions</a>
+    </nav>
   </header>
 
   <main>
     <section>
-      <h2>Chapter Topic and Author</h2>
-      <p>Topic: Compression Fundamentals | Name: Ming-Chang Yu (余洺錩) | Student ID: 1120845</p>
+      <h2>1. Chapter Topic and Author</h2>
+      <p><strong>Topic:</strong> Compression Fundamentals | <strong>Name:</strong> Ming-Chang Yu (余洺錩) | <strong>Student ID:</strong> 1120845</p>
 
-      <h2>Core Ideas</h2>
-      <p>Raw media files are very big. For example, an unshrunk 1080p 60fps video uses over 3 Gbps every second. That fills up storage space and slow internet very fast. <strong>Data Compression</strong> makes files smaller by using fewer bits, while keeping pictures and sounds nice and clear.</p>
+      <h2>2. Core Ideas</h2>
+      <p>Raw media files are very big. For example, an unshrunk 1080p 60fps video uses nearly 3 Gbps every second. That fills up storage space and slow internet very fast. <strong>Data Compression</strong> makes files smaller by using fewer bits, while keeping pictures and sounds nice and clear.</p>
       <p>Media compression shrinks files by removing three kinds of <strong>Data Redundancy</strong> (extra repeated parts):</p>
       <ul>
         <li><strong>Coding Redundancy:</strong> Some symbols show up a lot, and some show up only a little. Smart codes (like Huffman Coding or Arithmetic Coding) give short codes to common symbols and long codes to rare ones. Dictionary tools (like LZ77 and LZW) also spot repeated patterns and replace them with short pointers.</li>
@@ -27,11 +34,11 @@
       </ul>
       <p>Most lossy tools work in three simple steps: <strong>Transform</strong> (turn pixels into frequency waves), <strong>Quantize</strong> (round off and drop tiny details), and <strong>Entropy Code</strong> (pack the rest into short bits). Engineers also balance the <strong>Rate-Distortion Trade-off</strong>, which means picking the best mix of small file size (rate) and clear quality (low distortion).</p>
       <p>Claude Shannon found a math limit called <strong>Shannon Entropy (<i>H</i> = &minus;&sum; <i>p</i><sub><i>i</i></sub> log<sub>2</sub> <i>p</i><sub><i>i</i></sub>)</strong>. It shows the smallest average bits needed per symbol without losing data. In real life, <strong>Lossless Compression</strong> brings back every single original bit unchanged, which is great for text, code, medical scans, and master files. <strong>Lossy Compression</strong> drops small details forever to make files much smaller, which is great for online videos, social media photos, and video calls.</p>
+    </section>
 
-      <h2>Concept Diagram</h2>
+    <section>
+      <h2>3. Concept Diagram</h2>
       <figure>
-        <!-- Uncomment below to use an external image file -->
-        <!-- <img src="images/compression-fundamentals-diagram.png" alt="Data compression chart showing lossless and lossy paths"> -->
         <svg viewBox="0 0 760 320" width="100%" role="img" aria-label="Concept diagram of data compression showing lossless and lossy paths">
           <rect x="10" y="10" width="740" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
           <!-- Top Node -->
@@ -61,10 +68,10 @@
           <text x="430" y="254" fill="#334155" font-size="12.5">• Formats: JPEG, MP3, AAC, H.265, AV1</text>
           <text x="430" y="276" fill="#1d4ed8" font-size="12.5" font-weight="bold">• Result: Very small (10:1–100:1+), small loss</text>
         </svg>
-        <figcaption>Figure 1: Basic map of media data compression showing lossless and lossy paths (made by our team in SVG, based on Shannon's theory and media redundancy types).</figcaption>
+        <figcaption>Figure 1: Concept diagram of media data compression showing lossless and lossy paths. Source: Original SVG diagram created by Ming-Chang Yu (余洺錩), based on Shannon's information theory (1948) and multimedia redundancy classifications in Sayood (2017).</figcaption>
       </figure>
 
-      <h2>Comparison Summary</h2>
+      <h2>4. Comparison Summary</h2>
       <table>
         <thead>
           <tr>
@@ -108,56 +115,73 @@
       </table>
       <p>Table sources: Sayood, K. (2017). <em>Introduction to Data Compression</em> (5th ed.). Morgan Kaufmann; and Salomon, D. (2007). <em>Data Compression: The Complete Reference</em> (4th ed.). Springer.</p>
 
-      <h2>Real-World Uses</h2>
+      <h2>5. Real-World Uses</h2>
       <ol>
         <li>
-          <strong>Case 1: Adaptive Bitrate Video Streaming (YouTube and Netflix using H.265 / AV1)</strong>;
-          Source and claim: Based on the ITU-T H.265 standard (Sullivan et al., 2012) and AOMedia AV1 specs, video apps mix space prediction, motion tracking, and quantization to shrink 4K video down to a few Mbps. They also switch video quality on the fly to match your internet speed so playback stays smooth.
+          <strong>Case 1: Adaptive Bitrate Video Streaming (YouTube and Netflix using H.265 / AV1)</strong> —
+          <em>Source &amp; Claim:</em> Based on the ITU-T H.265 standard (Sullivan et al., 2012) and AOMedia AV1 specifications, video platforms combine spatial prediction, motion compensation, and quantization to shrink 4K video down to a few Mbps while switching video quality smoothly to match user internet speed.
         </li>
         <li>
-          <strong>Case 2: Fast Web and Phone Images (WebP and JPEG XL)</strong>;
-          Source and claim: Based on Google Developers' WebP study, lossy WebP uses prediction, quantization, and entropy coding to make image files about 25% to 34% smaller than old JPEG files at the same visual quality (SSIM). This helps web pages load faster on phones and saves server data.
+          <strong>Case 2: Fast Web and Phone Images (WebP)</strong> —
+          <em>Source &amp; Claim:</em> Based on Google Developers' WebP study, lossy WebP uses intra-frame prediction, quantization, and entropy coding to make image files about 25% to 34% smaller than comparable JPEG files at similar visual quality, helping web pages load faster on mobile devices.
         </li>
         <li>
-          <strong>Case 3: Music Streaming and Live Voice Calls (AAC and Opus)</strong>;
-          Source and claim: Based on the ISO/IEC 14496-3 (AAC) standard and IETF RFC 6716 (Opus) specification, audio apps use human ear masking rules to drop soft sounds hidden behind loud sounds. This lets music apps stream clear songs at low bitrates and helps voice apps keep calls clear even on weak mobile networks.
+          <strong>Case 3: Music Streaming and Live Voice Calls (AAC and Opus)</strong> —
+          <em>Source &amp; Claim:</em> Based on the ISO/IEC 14496-3 (AAC) standard and IETF RFC 6716 (Opus) specification, audio codecs use psychoacoustic masking rules to drop soft sounds hidden behind louder sounds, keeping music and voice calls clear at low bitrates.
         </li>
         <li>
-          <strong>Case 4: Hospital Scans and Master Audio Storage (DICOM JPEG-LS and FLAC)</strong>;
-          Source and claim: Based on the NEMA DICOM medical imaging standard and IETF RFC 9639 (FLAC), hospitals use lossless compression for X-rays and MRI scans so every single pixel stays exact for doctors. Music studios also use FLAC to shrink master audio files to roughly half their raw size without losing sound quality.
+          <strong>Case 4: Hospital Scans and Master Audio Storage (DICOM and FLAC)</strong> —
+          <em>Source &amp; Claim:</em> Based on the NEMA DICOM medical imaging standard and IETF RFC 9639 (FLAC), hospitals use lossless compression for X-rays and MRI scans so every pixel stays exact for diagnosis, while studios use FLAC to shrink master audio without losing sound quality.
         </li>
       </ol>
     </section>
 
     <section>
-      <h2>Further Reading: Five Annotated Resources</h2>
-      <p>Each item includes the full title, author/group, type, year, working DOI/URL, supported idea, and reason to read. At least one item is an official technical standard.</p>
+      <h2>6. Further Reading: Five Annotated Resources</h2>
       <ol>
         <li>
-          <strong>A Mathematical Theory of Communication</strong> | Claude E. Shannon (Bell System Technical Journal) | Journal Article (1948) | <a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="noopener">https://doi.org/10.1002/j.1538-7305.1948.tb01338.x</a> | Supported idea: Shannon Entropy and the math limit of lossless compression | Reason to read: This classic paper started information theory and proves the smallest bit size any lossless code can reach.
+          <strong>A Mathematical Theory of Communication</strong> | Claude E. Shannon (Bell System Technical Journal) | Journal Article (1948) | <a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="noopener">https://doi.org/10.1002/j.1538-7305.1948.tb01338.x</a> | <em>Supported Concept:</em> Shannon Entropy and the theoretical limit of lossless data compression. | <em>Why Read:</em> This foundational paper started information theory and proves the smallest average bit rate any lossless code can achieve.
         </li>
         <li>
-          <strong>A Method for the Construction of Minimum-Redundancy Codes</strong> | David A. Huffman (Proceedings of the IRE) | Journal Article (1952) | <a href="https://doi.org/10.1109/JRPROC.1952.273898" target="_blank" rel="noopener">https://doi.org/10.1109/JRPROC.1952.273898</a> | Supported idea: Coding redundancy and shortest prefix variable-length codes | Reason to read: Shows how to build clean, shortest codes based on symbol frequency, which is still used inside ZIP and JPEG today.
+          <strong>A Method for the Construction of Minimum-Redundancy Codes</strong> | David A. Huffman (Proceedings of the IRE) | Journal Article (1952) | <a href="https://doi.org/10.1109/JRPROC.1952.273898" target="_blank" rel="noopener">https://doi.org/10.1109/JRPROC.1952.273898</a> | <em>Supported Concept:</em> Coding redundancy and optimal prefix-free variable-length codes. | <em>Why Read:</em> Shows how to build shortest binary codes based on symbol frequency, which is still used inside ZIP, PNG, and JPEG today.
         </li>
         <li>
-          <strong>ITU-T Recommendation T.81 (ISO/IEC 10918-1): Digital compression and coding of continuous-tone still images — Requirements and guidelines</strong> | International Telecommunication Union (ITU-T) &amp; ISO/IEC | International Technical Standard (1992) | <a href="https://www.itu.int/rec/T-REC-T.81" target="_blank" rel="noopener">https://www.itu.int/rec/T-REC-T.81</a> | Supported idea: DCT, quantization tables, and eye-based lossy image compression | Reason to read: The official world standard for JPEG images, explaining color shifts, 8×8 DCT blocks, quantization, and entropy coding step by step.
+          <strong>ITU-T Recommendation T.81 (ISO/IEC 10918-1): Digital compression and coding of continuous-tone still images — Requirements and guidelines</strong> | International Telecommunication Union (ITU-T) &amp; ISO/IEC | International Technical Standard (1992) | <a href="https://www.itu.int/rec/T-REC-T.81" target="_blank" rel="noopener">https://www.itu.int/rec/T-REC-T.81</a> | <em>Supported Concept:</em> Discrete Cosine Transform (DCT), quantization tables, and psychovisual lossy image compression. | <em>Why Read:</em> The official world standard for JPEG images, explaining color conversion, 8×8 DCT blocks, quantization, and entropy coding step by step.
         </li>
         <li>
-          <strong>Overview of the High Efficiency Video Coding (HEVC) Standard</strong> | Gary J. Sullivan, Jens-Rainer Ohm, Woo-Jin Han, &amp; Thomas Wiegand (IEEE Transactions on Circuits and Systems for Video Technology) | Journal Article (2012) | <a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener">https://doi.org/10.1109/TCSVT.2012.2221191</a> | Supported idea: Removing spatial redundancy (intra-frame) and temporal redundancy (motion compensation) in video | Reason to read: Written by the standard's creators, it clearly explains how modern video coding combines block trees, motion tracking, and CABAC to get high compression.
+          <strong>Overview of the High Efficiency Video Coding (HEVC) Standard</strong> | Gary J. Sullivan, Jens-Rainer Ohm, Woo-Jin Han, &amp; Thomas Wiegand (IEEE Transactions on Circuits and Systems for Video Technology) | Journal Article (2012) | <a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener">https://doi.org/10.1109/TCSVT.2012.2221191</a> | <em>Supported Concept:</em> Removing spatial redundancy (intra-frame prediction) and temporal redundancy (motion compensation) in video. | <em>Why Read:</em> Written by the standard's creators, it clearly explains how modern video coding combines block trees, motion vectors, and CABAC entropy coding.
         </li>
         <li>
-          <strong>Introduction to Data Compression (5th Edition)</strong> | Khalid Sayood (Morgan Kaufmann / Elsevier) | Academic Textbook (2017) | <a href="https://doi.org/10.1016/C2015-0-06248-7" target="_blank" rel="noopener">https://doi.org/10.1016/C2015-0-06248-7</a> | Supported idea: Complete lossless and lossy systems, dictionary coding (LZ77/LZ78), and rate-distortion theory | Reason to read: A clear textbook that connects basic math rules to real audio, image, and video compression tools.
+          <strong>Introduction to Data Compression (5th Edition)</strong> | Khalid Sayood (Morgan Kaufmann / Elsevier) | Academic Textbook (2017) | <a href="https://doi.org/10.1016/C2015-0-06248-7" target="_blank" rel="noopener">https://doi.org/10.1016/C2015-0-06248-7</a> | <em>Supported Concept:</em> Complete lossless and lossy compression pipelines, dictionary coding (LZ77/LZW), and rate-distortion trade-offs. | <em>Why Read:</em> A clear textbook that connects basic information theory to real audio, image, and video compression tools.
         </li>
       </ol>
+    </section>
 
-      <h2>Learning Reflection</h2>
-      <p>Learning about compression taught me that shrinking files is not magic; it is a careful balance between math limits and human senses. Many people think lossless tools can shrink any file forever. However, as Claude Shannon (1948) proved in <em>A Mathematical Theory of Communication</em>, lossless codes cannot go below the entropy limit. In fact, zipping an already compressed file again can make it slightly bigger because of extra file headers.</p>
+    <section>
+      <h2>7. Connections to Other Sections</h2>
+      <ul>
+        <li>
+          <a href="section-2.html"><strong>Section 2: Image Compression</strong></a> —
+          Image formats directly apply the lossless and lossy building blocks introduced here: PNG uses dictionary and Huffman entropy coding to remove coding redundancy without data loss, while JPEG, WebP, and AVIF apply spatial prediction, Discrete Cosine Transform (DCT), and quantization to drop psychovisual details.
+        </li>
+        <li>
+          <a href="section-3.html"><strong>Section 3: Video Compression</strong></a> —
+          Video codecs extend single-image spatial compression into the time dimension by removing temporal redundancy across consecutive frames through Motion Estimation and Motion Compensation, while relying on arithmetic coding (CABAC) at the final stage.
+        </li>
+        <li>
+          <a href="section-4.html"><strong>Section 4: Audio Compression</strong></a> —
+          Lossy audio codecs like MP3, AAC, and Opus rely on psychoacoustic redundancy—dropping quiet sounds masked by louder frequencies—whereas lossless formats like FLAC preserve exact audio samples within Shannon's entropy limit.
+        </li>
+      </ul>
 
-      <h2>AI and Source Use</h2>
-      <p>Google Gemini helped organize the HTML structure, clean up the comparison table, and simplify the English text on this page. All technical terms, math formulas, standards, and the five reading links were checked by our team against IEEE Xplore, ITU-T, and class notes to make sure everything is true and accurate.</p>
+      <h2>8. Learning Reflection</h2>
+      <p>Learning about compression fundamentals taught me that shrinking multimedia files is not magic; it is a careful engineering balance between mathematical limits and human perception. Before studying this topic, a common misconception I had was thinking lossless tools can keep shrinking any file smaller and smaller if you compress it multiple times. However, as Claude Shannon (1948) proved in <em>A Mathematical Theory of Communication</em>, lossless coding cannot compress data below its Shannon entropy limit without losing information. In practice, zipping an already compressed file like a JPEG or MP3 again does not save space and can even make the file slightly larger because of added container headers. Understanding this limit helped me see why streaming services rely on lossy perceptual coding to save real bandwidth.</p>
+
+      <h2>9. AI and Source Use</h2>
+      <p>Google Gemini helped organize the HTML structure, clean up the comparison table, and simplify the English phrasing on this page. All technical definitions, the Shannon entropy formula, standards, and the five annotated reading links were verified by the author against IEEE Xplore, ITU-T documents, and course lecture notes.</p>
     </section>
   </main>
 
-  <footer>Introduction to Multimedia Communications · Chapter 1: Compression Fundamentals</footer>
+  <footer>Introduction to Multimedia Communications | Group 1 | Section 1: Compression Fundamentals — Ming-Chang Yu (1120845)</footer>
 </body>
 </html>
