@@ -63,6 +63,10 @@
     .table-scroll th {
       background: #e8f1f8;
     }
+    .mono {
+      font-family: "Consolas", "SFMono-Regular", Menlo, Monaco, monospace;
+      font-size: 0.9em;
+    }
     .resource-list li,
     .app-list li,
     .conn-list li {
@@ -88,7 +92,6 @@
   </header>
 
   <main>
-    <!-- 1. TITLE AND OWNERSHIP -->
     <section id="ownership">
       <h2>1. Title and Ownership</h2>
       <p><strong>Project Topic:</strong> Multimedia Compression</p>
@@ -97,7 +100,6 @@
       <p><strong>Student ID:</strong> 1140466</p>
     </section>
 
-    <!-- 2. CORE CONCEPTS -->
     <section id="concepts">
       <h2>2. Core Concepts</h2>
       <p>Compression helps deliver video over limited bandwidth. However, a single fixed-quality stream cannot respond well when a viewer's connection changes. <strong>Adaptive Bitrate Streaming (ABR)</strong> addresses this by providing several encoded representations of the same video, often at different resolutions and bitrates.</p>
@@ -105,7 +107,6 @@
       <p><strong>Codec versus Delivery Protocol:</strong> H.264, HEVC, and AV1 are codecs that compress video. HLS and MPEG-DASH are delivery approaches that organize encoded media into segments and playlists or manifests. ABR is the player's selection strategy, not a codec itself <a href="#ref1">[1]</a> <a href="#ref3">[3]</a> <a href="#ref4">[4]</a>.</p>
     </section>
 
-    <!-- 3. TECHNICAL ILLUSTRATION -->
     <section id="illustration">
       <h2>3. Technical Illustration</h2>
       <figure class="figure" id="abr-figure">
@@ -115,7 +116,6 @@
       <p class="source-note"><strong>Illustration Credit:</strong> This concept diagram was adapted and refined with AI assistance for this project, using the ABR workflow documented by MDN and the HLS variant-stream model in RFC 8216. The resolution levels are illustrative examples, not prescribed thresholds <a href="#ref1">[1]</a> <a href="#ref2">[2]</a>.</p>
     </section>
 
-    <!-- 4. STRUCTURED COMPARISON -->
     <section id="comparison">
       <h2>4. Structured Comparison</h2>
       <p>The following table compares single-bitrate delivery with adaptive bitrate streaming.</p>
@@ -160,7 +160,6 @@
       <p class="source-note"><strong>Table Sources:</strong> This qualitative comparison is based on adaptive streaming workflows described by MDN and the variant stream mechanism in RFC 8216 <a href="#ref1">[1]</a> <a href="#ref2">[2]</a>.</p>
     </section>
 
-    <!-- 5. REAL-WORLD APPLICATIONS -->
     <section id="applications">
       <h2>5. Real-World Applications</h2>
       <ol class="app-list">
@@ -179,7 +178,6 @@
       </ol>
     </section>
 
-    <!-- 6. ANNOTATED RESOURCES -->
     <section id="references">
       <h2>6. Annotated Resources</h2>
       <ol class="resource-list">
@@ -226,7 +224,6 @@
       </ol>
     </section>
 
-    <!-- 7. CONNECTIONS -->
     <section id="connections">
       <h2>7. Connections to Other Sections</h2>
       <ul class="conn-list">
@@ -241,13 +238,11 @@
       </ul>
     </section>
 
-    <!-- 8. LEARNING REFLECTION -->
     <section id="reflection">
       <h2>8. Learning Reflection</h2>
       <p>Before studying adaptive streaming, I mainly associated compression with making files smaller. This project helped me understand that the viewer's experience also depends on how compressed media is delivered. A high-resolution video is not necessarily the best choice if the connection cannot sustain its bitrate; temporarily selecting a lower-quality segment often produces smoother playback. I also learned to distinguish a codec such as AV1 from a streaming protocol such as HLS: the codec reduces the data required to represent video, while the delivery system organizes encoded segments for transmission, as described in RFC 8216 <a href="#ref2">[2]</a>. A limitation of ABR is that quality switches can be noticeable, and severe network drops can still cause buffering.</p>
     </section>
 
-    <!-- 9. AI AND SOURCE USE -->
     <section id="ai-use">
       <h2>9. AI and Source Use</h2>
       <p>ChatGPT assisted with content organization, English editing, HTML formatting, and refinement of the ABR concept diagram. Technical statements and key terminology were cross-checked against the linked MDN <a href="#ref1">[1]</a> <a href="#ref3">[3]</a>, RFC 8216 <a href="#ref2">[2]</a>, AOMedia <a href="#ref4">[4]</a>, and WebRTC <a href="#ref5">[5]</a> resources. The illustration is disclosed as AI-assisted rather than independently hand-drawn, and the author remains responsible for reviewing the diagram and explaining the technical content.</p>

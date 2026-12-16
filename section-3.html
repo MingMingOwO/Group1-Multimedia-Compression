@@ -17,11 +17,13 @@
     main section h2 {
       margin-top: 28px;
     }
+    main section h3 {
+      margin-top: 22px;
+    }
     .figure {
       margin: 18px 0;
       text-align: center;
     }
-    .figure svg,
     .figure img {
       display: block;
       width: 100%;
@@ -61,6 +63,10 @@
     .table-scroll th {
       background: #e8f1f8;
     }
+    .mono {
+      font-family: "Consolas", "SFMono-Regular", Menlo, Monaco, monospace;
+      font-size: 0.9em;
+    }
     .resource-list li,
     .app-list li,
     .conn-list li {
@@ -86,7 +92,6 @@
   </header>
 
   <main>
-    <!-- 1. TITLE AND OWNERSHIP -->
     <section id="ownership">
       <h2>1. Title and Ownership</h2>
       <p><strong>Project Topic:</strong> Multimedia Compression</p>
@@ -95,7 +100,6 @@
       <p><strong>Student ID:</strong> 1140362</p>
     </section>
 
-    <!-- 2. CORE CONCEPTS -->
     <section id="concepts">
       <h2>2. Core Concepts</h2>
       <p>Uncompressed digital video demands enormous bandwidth and storage. For example, a raw 1080p video at 60 frames per second with 24-bit color requires nearly <strong>3 Gbps</strong>—over 22 GB per minute. <strong>Video Compression</strong> makes streaming, broadcasting, and mobile recording practical by removing three main types of redundancy <a href="#ref1">[1]</a> <a href="#ref2">[2]</a>:</p>
@@ -113,53 +117,15 @@
       </ul>
     </section>
 
-    <!-- 3. TECHNICAL ILLUSTRATION -->
     <section id="illustration">
       <h2>3. Technical Illustration</h2>
       <figure class="figure">
-        <svg viewBox="0 0 760 210" width="100%" role="img" aria-label="Hybrid Video Encoder Pipeline Diagram">
-          <defs>
-            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
-            </marker>
-          </defs>
-          <rect x="10" y="30" width="115" height="54" rx="8" fill="#e8f1f8" stroke="#1d4ed8" stroke-width="1.5"/>
-          <text x="67" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">Raw Video</text>
-          <text x="67" y="70" font-size="11" text-anchor="middle" fill="#334155">YUV 4:2:0 Blocks</text>
-
-          <rect x="155" y="30" width="130" height="54" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
-          <text x="220" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#1d4ed8">Prediction</text>
-          <text x="220" y="70" font-size="11" text-anchor="middle" fill="#334155">Intra / Motion (ME)</text>
-
-          <rect x="315" y="30" width="125" height="54" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
-          <text x="377" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#1d4ed8">Transform</text>
-          <text x="377" y="70" font-size="11" text-anchor="middle" fill="#334155">DCT / DST Residual</text>
-
-          <rect x="470" y="30" width="125" height="54" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
-          <text x="532" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#1d4ed8">Quantization</text>
-          <text x="532" y="70" font-size="11" text-anchor="middle" fill="#334155">Drop High-Freq Loss</text>
-
-          <rect x="625" y="30" width="125" height="54" rx="8" fill="#1e293b" stroke="#1e293b" stroke-width="1.5"/>
-          <text x="687" y="53" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">Entropy Coding</text>
-          <text x="687" y="70" font-size="11" text-anchor="middle" fill="#93c5fd">CABAC Bitstream</text>
-
-          <rect x="315" y="135" width="280" height="48" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
-          <text x="455" y="156" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">In-Loop Reconstruction &amp; Deblocking Filter</text>
-          <text x="455" y="172" font-size="11" text-anchor="middle" fill="#475569">Decoded Picture Buffer (Reference Frames)</text>
-
-          <line x1="125" y1="57" x2="150" y2="57" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arrow)"/>
-          <line x1="285" y1="57" x2="310" y2="57" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arrow)"/>
-          <line x1="440" y1="57" x2="465" y2="57" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arrow)"/>
-          <line x1="595" y1="57" x2="620" y2="57" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arrow)"/>
-          <path d="M 532 84 L 532 130" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
-          <path d="M 315 159 L 220 159 L 220 89" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
-        </svg>
+        <img src="images/section-3-video-compression.svg" alt="Hybrid block-based video encoder pipeline featuring motion compensation, transform quantization, entropy coding, and an internal reconstruction loop" loading="lazy">
         <figcaption>Figure 1. Hybrid block-based video encoder pipeline featuring motion compensation, transform quantization, entropy coding, and an internal reconstruction loop.</figcaption>
       </figure>
       <p class="source-note"><strong>Illustration Credit:</strong> Original SVG diagram created by Ting-Fu Guo (郭庭輔), adapted from the hybrid video coding architectures described in ITU-T H.264 <a href="#ref1">[1]</a> and Sullivan et al. (2012) <a href="#ref2">[2]</a>.</p>
     </section>
 
-    <!-- 4. STRUCTURED COMPARISON -->
     <section id="comparison">
       <h2>4. Structured Comparison</h2>
       <p>Over the past two decades, video compression standards have evolved to support higher resolutions (4K/8K) and streaming efficiency through larger, more flexible block partitions and improved entropy coding.</p>
@@ -198,7 +164,6 @@
       <p class="source-note"><strong>Table Sources:</strong> Compiled from ITU-T Recommendation H.264 <a href="#ref1">[1]</a>, Sullivan et al. (2012) <a href="#ref2">[2]</a>, AOMedia AV1 Specification <a href="#ref3">[3]</a>, Lin (2013) <a href="#ref4">[4]</a>, and ClaireC (2023) <a href="#ref5">[5]</a>.</p>
     </section>
 
-    <!-- 5. REAL-WORLD APPLICATIONS -->
     <section id="applications">
       <h2>5. Real-World Applications</h2>
       <ol class="app-list">
@@ -217,7 +182,6 @@
       </ol>
     </section>
 
-    <!-- 6. ANNOTATED RESOURCES -->
     <section id="references">
       <h2>6. Annotated Resources</h2>
       <ol class="resource-list">
@@ -264,7 +228,6 @@
       </ol>
     </section>
 
-    <!-- 7. CONNECTIONS -->
     <section id="connections">
       <h2>7. Connections to Other Sections</h2>
       <ul class="conn-list">
@@ -283,16 +246,14 @@
       </ul>
     </section>
 
-    <!-- 8. LEARNING REFLECTION -->
     <section id="reflection">
       <h2>8. Learning Reflection</h2>
       <p>Studying video compression revealed why video achieves dramatically higher compression ratios (often 100:1 or more) than standalone images: consecutive frames share vast temporal redundancy that motion vectors can reuse efficiently. A common misconception I had before this project was assuming that using more B-frames is better for every video application. In reality, because B-frames depend on future reference frames, they introduce buffering and decoding delay—making them unsuitable for low-latency video conferencing such as WebRTC. Furthermore, as Sullivan et al. (2012) documented in their IEEE overview of HEVC <a href="#ref2">[2]</a>, expanding block structures up to 64×64 Coding Tree Units enables H.265 to reduce bitrates by roughly 50% compared with H.264 at comparable visual quality, though at higher encoding complexity.</p>
     </section>
 
-    <!-- 9. AI AND SOURCE USE -->
     <section id="ai-use">
       <h2>9. AI and Source Use</h2>
-      <p>Google Gemini was used to structure the HTML layout to match the group template, draft the inline SVG encoder pipeline diagram, and refine the English explanations. All codec specifications, block sizes, and the five reference links were verified against ITU-T H.264 <a href="#ref1">[1]</a>, IEEE TCSVT <a href="#ref2">[2]</a>, AOMedia <a href="#ref3">[3]</a>, and course lecture materials.</p>
+      <p>Google Gemini was used to structure the HTML layout to match the group template, draft the SVG encoder pipeline diagram, and refine the English explanations. All codec specifications, block sizes, and the five reference links were verified against ITU-T H.264 <a href="#ref1">[1]</a>, IEEE TCSVT <a href="#ref2">[2]</a>, AOMedia <a href="#ref3">[3]</a>, and course lecture materials.</p>
     </section>
   </main>
 

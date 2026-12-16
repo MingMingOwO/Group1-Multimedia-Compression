@@ -17,11 +17,13 @@
     main section h2 {
       margin-top: 28px;
     }
+    main section h3 {
+      margin-top: 22px;
+    }
     .figure {
       margin: 18px 0;
       text-align: center;
     }
-    .figure svg,
     .figure img {
       display: block;
       width: 100%;
@@ -61,6 +63,10 @@
     .table-scroll th {
       background: #e8f1f8;
     }
+    .mono {
+      font-family: "Consolas", "SFMono-Regular", Menlo, Monaco, monospace;
+      font-size: 0.9em;
+    }
     .resource-list li,
     .app-list li,
     .conn-list li {
@@ -86,7 +92,6 @@
   </header>
 
   <main>
-    <!-- 1. TITLE AND OWNERSHIP -->
     <section id="ownership">
       <h2>1. Title and Ownership</h2>
       <p><strong>Project Topic:</strong> Multimedia Compression</p>
@@ -95,7 +100,6 @@
       <p><strong>Student ID:</strong> 1120845</p>
     </section>
 
-    <!-- 2. CORE CONCEPTS -->
     <section id="concepts">
       <h2>2. Core Concepts</h2>
       <p>Raw media files are very big. For example, an uncompressed 1080p 60fps video uses nearly 3 Gbps every second, which fills up storage space and slow internet connections very fast. <strong>Data Compression</strong> makes files smaller by using fewer bits while keeping pictures and sounds clear <a href="#ref5">[5]</a>.</p>
@@ -109,41 +113,15 @@
       <p>Claude Shannon established a mathematical lower bound called <strong>Shannon Entropy (<i>H</i> = &minus;&sum; <i>p</i><sub><i>i</i></sub> log<sub>2</sub> <i>p</i><sub><i>i</i></sub>)</strong>, which defines the smallest average number of bits needed per symbol without losing information <a href="#ref1">[1]</a>. <strong>Lossless Compression</strong> reconstructs every original bit unchanged (suited for text, code, medical imaging, and master archives), whereas <strong>Lossy Compression</strong> discards imperceptible details permanently to achieve much higher compression ratios for streaming and everyday media <a href="#ref5">[5]</a>.</p>
     </section>
 
-    <!-- 3. TECHNICAL ILLUSTRATION -->
     <section id="illustration">
       <h2>3. Technical Illustration</h2>
       <figure class="figure">
-        <svg viewBox="0 0 760 320" width="100%" role="img" aria-label="Concept diagram of data compression showing lossless and lossy paths">
-          <rect x="10" y="10" width="740" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-          <rect x="240" y="26" width="280" height="44" rx="8" fill="#1e293b"/>
-          <text x="380" y="53" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">Raw Multimedia Data</text>
-          <line x1="380" y1="70" x2="380" y2="95" stroke="#64748b" stroke-width="2"/>
-          <line x1="195" y1="95" x2="565" y2="95" stroke="#64748b" stroke-width="2"/>
-          <line x1="195" y1="95" x2="195" y2="115" stroke="#64748b" stroke-width="2"/>
-          <line x1="565" y1="95" x2="565" y2="115" stroke="#64748b" stroke-width="2"/>
-          <rect x="45" y="115" width="300" height="40" rx="8" fill="#0f766e"/>
-          <text x="195" y="140" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">Lossless Compression</text>
-          <rect x="45" y="165" width="300" height="125" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
-          <text x="60" y="188" fill="#0f172a" font-size="13" font-weight="bold">• Removes: Coding &amp; repeat patterns</text>
-          <text x="60" y="210" fill="#334155" font-size="12.5">• Math limit: Shannon Entropy (H)</text>
-          <text x="60" y="232" fill="#334155" font-size="12.5">• Methods: Huffman, LZW, DEFLATE</text>
-          <text x="60" y="254" fill="#334155" font-size="12.5">• Formats: PNG, FLAC, ZIP, FFV1</text>
-          <text x="60" y="276" fill="#0f766e" font-size="12.5" font-weight="bold">• Result: Exact bit copy (1.5:1–3:1)</text>
-          <rect x="415" y="115" width="300" height="40" rx="8" fill="#1d4ed8"/>
-          <text x="565" y="140" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">Lossy Compression</text>
-          <rect x="415" y="165" width="300" height="125" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5"/>
-          <text x="430" y="188" fill="#0f172a" font-size="13" font-weight="bold">• Removes: Space, time &amp; sense details</text>
-          <text x="430" y="210" fill="#334155" font-size="12.5">• Steps: DCT → Quantize → Entropy code</text>
-          <text x="430" y="232" fill="#334155" font-size="12.5">• Methods: Quantization, Motion (MC)</text>
-          <text x="430" y="254" fill="#334155" font-size="12.5">• Formats: JPEG, MP3, AAC, H.265, AV1</text>
-          <text x="430" y="276" fill="#1d4ed8" font-size="12.5" font-weight="bold">• Result: Very small (10:1–100:1+), small loss</text>
-        </svg>
+        <img src="images/section-1-compression-fundamentals.svg" alt="Concept diagram of data compression comparing lossless and lossy processing paths" loading="lazy">
         <figcaption>Figure 1. Concept diagram of media data compression comparing lossless and lossy processing paths.</figcaption>
       </figure>
       <p class="source-note"><strong>Illustration Credit:</strong> Original SVG diagram created by Ming-Chang Yu (余洺錩), based on Shannon's information theory <a href="#ref1">[1]</a> and multimedia redundancy classifications in Sayood (2017) <a href="#ref5">[5]</a>.</p>
     </section>
 
-    <!-- 4. STRUCTURED COMPARISON -->
     <section id="comparison">
       <h2>4. Structured Comparison</h2>
       <p>The table below summarizes the key technical differences between lossless and lossy compression approaches.</p>
@@ -193,7 +171,6 @@
       <p class="source-note"><strong>Table Sources:</strong> Compiled from Shannon (1948) <a href="#ref1">[1]</a>, Huffman (1952) <a href="#ref2">[2]</a>, and Sayood (2017) <a href="#ref5">[5]</a>.</p>
     </section>
 
-    <!-- 5. REAL-WORLD APPLICATIONS -->
     <section id="applications">
       <h2>5. Real-World Applications</h2>
       <ol class="app-list">
@@ -212,7 +189,6 @@
       </ol>
     </section>
 
-    <!-- 6. ANNOTATED RESOURCES -->
     <section id="references">
       <h2>6. Annotated Resources</h2>
       <ol class="resource-list">
@@ -259,7 +235,6 @@
       </ol>
     </section>
 
-    <!-- 7. CONNECTIONS -->
     <section id="connections">
       <h2>7. Connections to Other Sections</h2>
       <ul class="conn-list">
@@ -278,13 +253,11 @@
       </ul>
     </section>
 
-    <!-- 8. LEARNING REFLECTION -->
     <section id="reflection">
       <h2>8. Learning Reflection</h2>
       <p>Studying compression fundamentals taught me that shrinking multimedia files is not magic; it is a careful engineering balance between mathematical bounds and human perception. Before working on this topic, a common misconception I held was believing that lossless compression tools could keep shrinking any file smaller if applied repeatedly. However, as Claude Shannon (1948) proved in <em>A Mathematical Theory of Communication</em> <a href="#ref1">[1]</a>, lossless coding cannot compress data below its Shannon entropy limit without losing information. In practice, re-zipping an already compressed file such as a JPEG or MP3 saves virtually no space and can even increase file size slightly due to added container headers. Understanding this limit clarified why modern streaming platforms rely on lossy perceptual coding to save substantial bandwidth.</p>
     </section>
 
-    <!-- 9. AI AND SOURCE USE -->
     <section id="ai-use">
       <h2>9. AI and Source Use</h2>
       <p>Google Gemini was used to organize the HTML structure, format the comparison table, and refine the English phrasing on this page. All technical definitions, the Shannon entropy formula, standards, and the five annotated reading links were independently verified by the author against IEEE Xplore, ITU-T documents, and course lecture notes.</p>

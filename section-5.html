@@ -63,6 +63,10 @@
     .table-scroll th {
       background: #e8f1f8;
     }
+    .mono {
+      font-family: "Consolas", "SFMono-Regular", Menlo, Monaco, monospace;
+      font-size: 0.9em;
+    }
     .resource-list li,
     .app-list li,
     .conn-list li {
@@ -88,7 +92,6 @@
   </header>
 
   <main>
-    <!-- 1. TITLE AND OWNERSHIP -->
     <section id="ownership">
       <h2>1. Title and Ownership</h2>
       <p><strong>Project Topic:</strong> Multimedia Compression</p>
@@ -97,7 +100,6 @@
       <p><strong>Student ID:</strong> 1140357</p>
     </section>
 
-    <!-- 2. CORE CONCEPTS -->
     <section id="concepts">
       <h2>2. Core Concepts</h2>
       <p>Compression makes multimedia files easier to store, upload, and transmit over networks. However, producing the smallest possible file is not automatically the optimal engineering decision. Some formats reduce file size by discarding perceptual information, whereas others preserve original data bits at the cost of larger storage footprints <a href="#ref2">[2]</a>.</p>
@@ -105,22 +107,20 @@
       <ul>
         <li><strong>File Size &amp; Bitrate Efficiency:</strong> How much storage capacity or network throughput is required to achieve a target visual or audio quality level <a href="#ref1">[1]</a> <a href="#ref6">[6]</a>.</li>
         <li><strong>Signal Quality &amp; Distortion Behavior:</strong> Whether the format preserves exact samples (lossless) or introduces quantization artifacts at lower bitrates (lossy) <a href="#ref2">[2]</a> <a href="#ref4">[4]</a>.</li>
-        <li><strong>Computing Workload &amp; Compatibility:</strong> How much CPU or hardware acceleration is required for encoding and decoding, and whether target browsers and devices support playback <a href="#ref3">[3]</a> <a href="#ref7">[7]</a>.</li>
+        <li><strong>Computing Workload &amp; Compatibility:</strong> How much CPU or hardware acceleration is required for encoding and decoding, and whether target browsers and devices support playback <a href="#ref3">[3]</a> <a href="#ref6">[6]</a>.</li>
       </ul>
       <p>A critical distinction exists between <strong>encoding workload</strong> (creating the compressed file) and <strong>decoding workload</strong> (playing it back). Newer standards such as AV1 and AVIF require higher computational effort during software encoding, yet can play back smoothly on devices equipped with dedicated hardware decoders <a href="#ref3">[3]</a> <a href="#ref6">[6]</a>.</p>
     </section>
 
-    <!-- 3. TECHNICAL ILLUSTRATION -->
     <section id="illustration">
       <h2>3. Technical Illustration</h2>
       <figure class="figure">
-        <img src="images/section-5-comparison-of-compression-technologies.png" alt="Cross-media comparison chart summarizing trade-offs across image, video, and audio compression technologies in file size, quality, complexity, and compatibility" loading="lazy">
+        <img src="images/section-5-comparison-of-compression-technologies.svg" alt="Cross-media comparison chart summarizing trade-offs across image, video, and audio compression technologies in file size, quality, complexity, and compatibility" loading="lazy">
         <figcaption>Figure 1. Cross-media comparison framework evaluating image, video, and audio compression standards across compression efficiency, computational cost, and platform support.</figcaption>
       </figure>
       <p class="source-note"><strong>Illustration Credit:</strong> Comparison chart prepared by 陳子嘉 for Group 1, synthesized from MDN Web Media Format Guides <a href="#ref2">[2]</a> <a href="#ref3">[3]</a> <a href="#ref4">[4]</a> and codec benchmark studies <a href="#ref1">[1]</a> <a href="#ref6">[6]</a>.</p>
     </section>
 
-    <!-- 4. STRUCTURED COMPARISON -->
     <section id="comparison">
       <h2>4. Structured Comparison</h2>
       <p>The tables below compare major image, video, and audio compression formats across efficiency, processing requirements, and device compatibility.</p>
@@ -247,7 +247,6 @@
       <p class="source-note"><strong>Table Sources:</strong> Synthesized from Google WebP Documentation <a href="#ref1">[1]</a>, MDN Web Media Guides <a href="#ref2">[2]</a> <a href="#ref3">[3]</a> <a href="#ref4">[4]</a>, IETF RFC 6716 <a href="#ref5">[5]</a>, and Grois et al. (2016) <a href="#ref6">[6]</a>.</p>
     </section>
 
-    <!-- 5. REAL-WORLD APPLICATIONS -->
     <section id="applications">
       <h2>5. Real-World Applications</h2>
       <ol class="app-list">
@@ -266,7 +265,6 @@
       </ol>
     </section>
 
-    <!-- 6. ANNOTATED RESOURCES -->
     <section id="references">
       <h2>6. Annotated Resources</h2>
       <ol class="resource-list">
@@ -321,7 +319,6 @@
       </ol>
     </section>
 
-    <!-- 7. CONNECTIONS -->
     <section id="connections">
       <h2>7. Connections to Other Sections</h2>
       <ul class="conn-list">
@@ -340,13 +337,11 @@
       </ul>
     </section>
 
-    <!-- 8. LEARNING REFLECTION -->
     <section id="reflection">
       <h2>8. Learning Reflection</h2>
       <p>Comparing compression technologies across image, video, and audio taught me that codec selection is fundamentally an engineering trade-off rather than a search for a single "best" format. A common misconception I had before this project was assuming that adopting the newest codec with the highest compression ratio is always optimal. In practice, newer formats such as AV1 and AVIF require substantially higher encoding computation and can face playback limitations on older hardware lacking dedicated decoders. Fair comparisons must evaluate codecs at matched perceptual quality under consistent test conditions. As documented in Google's WebP Compression Techniques guide <a href="#ref1">[1]</a>, lossy WebP images are typically 25%–34% smaller than comparable JPEG images and lossless WebP images are about 26% smaller than PNG images under Google's stated test conditions, illustrating why modern web workflows pair newer formats with compatible fallbacks.</p>
     </section>
 
-    <!-- 9. AI AND SOURCE USE -->
     <section id="ai-use">
       <h2>9. AI and Source Use</h2>
       <p>AI tools assisted with organizing the comparison tables, refining English phrasing, and aligning the HTML structure with the group template. All format capabilities, workload trade-offs, benchmark figures, and reference links were verified against Google Developers documentation <a href="#ref1">[1]</a>, MDN Web Docs <a href="#ref2">[2]</a> <a href="#ref3">[3]</a> <a href="#ref4">[4]</a>, IETF RFC 6716 <a href="#ref5">[5]</a>, and the IEEE PCS benchmark study <a href="#ref6">[6]</a>.</p>

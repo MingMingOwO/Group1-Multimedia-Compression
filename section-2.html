@@ -17,6 +17,9 @@
     main section h2 {
       margin-top: 28px;
     }
+    main section h3 {
+      margin-top: 22px;
+    }
     .figure {
       margin: 18px 0;
       text-align: center;
@@ -60,6 +63,10 @@
     .table-scroll th {
       background: #e8f1f8;
     }
+    .mono {
+      font-family: "Consolas", "SFMono-Regular", Menlo, Monaco, monospace;
+      font-size: 0.9em;
+    }
     .resource-list li,
     .app-list li,
     .conn-list li {
@@ -85,7 +92,6 @@
   </header>
 
   <main>
-    <!-- 1. TITLE AND OWNERSHIP -->
     <section id="ownership">
       <h2>1. Title and Ownership</h2>
       <p><strong>Project Topic:</strong> Multimedia Compression</p>
@@ -94,7 +100,6 @@
       <p><strong>Student ID:</strong> 1130457</p>
     </section>
 
-    <!-- 2. CORE CONCEPTS -->
     <section id="concepts">
       <h2>2. Core Concepts</h2>
       <p>Uncompressed bitmap images require large amounts of storage because they contain heavy <strong>spatial redundancy</strong> (neighboring pixels often share similar colors) and <strong>psychovisual redundancy</strong> (human eyes are more sensitive to brightness than to fine color or high-frequency texture details). Modern still-image formats remove these redundancies through three main mechanisms—prediction, frequency transformation, and quantization—split into lossless and lossy approaches.</p>
@@ -103,17 +108,15 @@
       <p><strong>Modern Hybrid Compression (WebP &amp; AVIF):</strong> Adapted from VP8 and AV1 video keyframe coding respectively, WebP and AVIF add multi-directional <strong>intra-frame prediction</strong> before transformation. By transforming, quantizing, and entropy-coding only the prediction residuals with flexible block sizes and modern arithmetic or symbol coding, they achieve much smaller file sizes at similar visual quality while supporting transparency and high dynamic range <a href="#ref3">[3]</a> <a href="#ref4">[4]</a>.</p>
     </section>
 
-    <!-- 3. TECHNICAL ILLUSTRATION -->
     <section id="illustration">
       <h2>3. Technical Illustration</h2>
       <figure class="figure">
-        <img src="images/section-2-compression-flow.png" alt="Dual-path image compression flowchart comparing lossless PNG with lossy JPEG, WebP, and AVIF, highlighting quantization as the point of irreversible loss" loading="lazy">
+        <img src="images/section-2-compression-flow.svg" alt="Dual-path image compression flowchart comparing lossless PNG with lossy JPEG, WebP, and AVIF, highlighting quantization as the point of irreversible loss" loading="lazy">
         <figcaption>Figure 1. Dual-path comparison of lossless (PNG) and lossy (JPEG, WebP, AVIF) image compression pipelines, highlighting prediction, transformation, and quantization.</figcaption>
       </figure>
-      <p class="source-note"><strong>Illustration Credit:</strong> Original diagram created by Po-Kai Ma (馬柏凱) in draw.io; pipeline stages adapted from Wallace (1992) <a href="#ref1">[1]</a>, IETF RFC 2083 <a href="#ref2">[2]</a>, and the AOMedia AVIF Specification <a href="#ref4">[4]</a>.</p>
+      <p class="source-note"><strong>Illustration Credit:</strong> Original diagram created by Po-Kai Ma (馬柏凱); pipeline stages adapted from Wallace (1992) <a href="#ref1">[1]</a>, IETF RFC 2083 <a href="#ref2">[2]</a>, and the AOMedia AVIF Specification <a href="#ref4">[4]</a>.</p>
     </section>
 
-    <!-- 4. STRUCTURED COMPARISON -->
     <section id="comparison">
       <h2>4. Structured Comparison</h2>
       <p>The following table compares four widely used still-image compression formats across coding mechanism, color capabilities, and ideal use cases.</p>
@@ -163,7 +166,6 @@
       <p class="source-note"><strong>Table Sources:</strong> Compiled from Wallace (1992) <a href="#ref1">[1]</a>, IETF RFC 2083 <a href="#ref2">[2]</a>, Google WebP Compression Study <a href="#ref3">[3]</a>, AOMedia AVIF Specification <a href="#ref4">[4]</a>, and MDN Web Docs <a href="#ref5">[5]</a>.</p>
     </section>
 
-    <!-- 5. REAL-WORLD APPLICATIONS -->
     <section id="applications">
       <h2>5. Real-World Applications</h2>
       <ol class="app-list">
@@ -178,7 +180,6 @@
       </ol>
     </section>
 
-    <!-- 6. ANNOTATED RESOURCES -->
     <section id="references">
       <h2>6. Annotated Resources</h2>
       <ol class="resource-list">
@@ -225,7 +226,6 @@
       </ol>
     </section>
 
-    <!-- 7. CONNECTIONS -->
     <section id="connections">
       <h2>7. Connections to Other Sections</h2>
       <ul class="conn-list">
@@ -244,13 +244,11 @@
       </ul>
     </section>
 
-    <!-- 8. LEARNING REFLECTION -->
     <section id="reflection">
       <h2>8. Learning Reflection</h2>
       <p>Working on this chapter helped me see that image file formats represent a careful trade-off between mathematical redundancy removal and human visual perception. PNG preserves every pixel through spatial prediction and entropy coding, JPEG drops high-frequency details via DCT and quantization, and WebP and AVIF borrow video intra-frame prediction to shrink residuals further. I previously assumed that the smallest file format is simply the best choice in every situation. However, fair comparisons require evaluating the same source image at matched visual quality while also accounting for encoding cost—AVIF achieves high compression efficiency, yet requires noticeably greater encoding CPU time than JPEG. As documented in Google's WebP Compression Study <a href="#ref3">[3]</a>, lossy WebP images average 25%–34% smaller than comparable JPEG files, while lossless WebP averages about 26% smaller than PNG.</p>
     </section>
 
-    <!-- 9. AI AND SOURCE USE -->
     <section id="ai-use">
       <h2>9. AI and Source Use</h2>
       <p>AI tools assisted during preparation with organizing the chapter outline, clarifying differences across JPEG, PNG, WebP, and AVIF encoding steps, drafting the initial flowchart structure, and refining HTML formatting and English phrasing. All technical explanations, format specifications, and benchmark figures were independently verified against the cited IEEE paper <a href="#ref1">[1]</a>, IETF RFC 2083 <a href="#ref2">[2]</a>, Google Developers study <a href="#ref3">[3]</a>, AOMedia specification <a href="#ref4">[4]</a>, and MDN Web Docs <a href="#ref5">[5]</a>, and the concept diagram was manually edited and exported by the author.</p>
